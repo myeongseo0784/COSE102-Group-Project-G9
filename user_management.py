@@ -1,9 +1,14 @@
 """
 User Management Module (Suho)
-- Sign up
-- Login
+- Sign up (mandatory profile creation)
+- Login (returns the logged-in user dict)
 - View / Edit / Delete personal profile
 - Input validation and JSON persistence (data/users.json)
+
+Team Rules Followed:
+- Uses `student_id` as the primary key for every user.
+- Only this module reads or writes `data/users.json`; other modules use `load_users()`.
+- Uses `Path(__file__).parent / "data"` for portable file paths.
 """
 
 import json
@@ -28,7 +33,6 @@ CRITERIA_LABELS = {
     "temperature_pref": "Temperature Preference",
 }
 
-# 질문 5개로 개인의 특성 파악
 QUESTIONS = {
     "sleep_schedule": (
         "What is your sleep schedule?",
@@ -71,16 +75,17 @@ QUESTIONS = {
 }
 
 
-# -------------------------------------------------------------------
-# 유저 데이터 입력/조회 (회원가입 + 로그인 + 프로필 관리)
-# -------------------------------------------------------------------
 class UserManager:
+    """Manages user accounts, authentication, and profile CRUD operations."""
 
     def __init__(self, users_file: Path = USERS_FILE):
         self.users_file = Path(users_file)
 
-    # users.json을 읽어서 리스트로 반환
+    # ------------------------------------------------------------------
+    # Data persistence
+    # ------------------------------------------------------------------
     def load_users(self) -> list[dict]:
+        """Load all users from data/users.json. Returns [] if missing or invalid."""
         try:
             with open(self.users_file, "r", encoding="utf-8") as f:
                 data = json.load(f)
@@ -88,14 +93,14 @@ class UserManager:
         except (FileNotFoundError, json.JSONDecodeError):
             return []
 
-    # 전체 유저 리스트를 data/users.json에 저장
     def save_users(self, users: list[dict]) -> None:
+        """Save the full user list to data/users.json."""
         self.users_file.parent.mkdir(parents=True, exist_ok=True)
         with open(self.users_file, "w", encoding="utf-8") as f:
             json.dump(users, f, ensure_ascii=False, indent=2)
 
-    # student_id가 일치하는 사용자 딕셔너리가 있으면 반환하고 없으면 None
     def find_user(self, student_id: str, users: list[dict] | None = None) -> dict | None:
+        """Find and return a user dict by primary key `student_id`."""
         if users is None:
             users = self.load_users()
         for user in users:
@@ -103,11 +108,9 @@ class UserManager:
                 return user
         return None
 
-    # -------------------------------------------------------------------
-    # 특성값 입력받기 및 입력값 검증
-    # -------------------------------------------------------------------
-
-    # 공백, 빈값 넣으면 다시 입력받도록
+    # ------------------------------------------------------------------
+    # Input validation helpers
+    # ------------------------------------------------------------------
     @staticmethod
     def _input_non_empty(prompt: str) -> str:
         while True:
@@ -116,7 +119,6 @@ class UserManager:
                 return value
             print("Input cannot be empty. Please try again.")
 
-    # 문자 입력하거나 지정 범위 탈출하면 다시 입력받도록
     @staticmethod
     def _input_int_range(prompt: str, minimum: int, maximum: int) -> int:
         while True:
@@ -129,7 +131,6 @@ class UserManager:
             except ValueError:
                 print("Invalid input. Please enter an integer.")
 
-    # 학번 8자리 이상 숫자인지 검증
     @staticmethod
     def _input_student_id() -> str:
         while True:
@@ -138,7 +139,6 @@ class UserManager:
                 return student_id
             print("Invalid Student ID. Please enter at least 8 digits (numbers only).")
 
-    # 비번 4글자 이상인지 검증
     @staticmethod
     def _input_password(prompt: str = "Password (at least 4 characters): ") -> str:
         while True:
@@ -147,7 +147,6 @@ class UserManager:
                 return password
             print("Password must be at least 4 characters long.")
 
-    # 성별 입력할때 소문자 입력해도 대문자로 바꾸고 M, F 이외의 입력은 불가하도록
     @staticmethod
     def _input_gender() -> str:
         while True:
@@ -156,7 +155,6 @@ class UserManager:
                 return gender
             print("Invalid input. Please enter 'M' or 'F'.")
 
-    # 사용 언어 입력받을때 쉼표로 구분된 문자열을 리스트로 변환
     @staticmethod
     def _input_languages() -> list[str]:
         while True:
@@ -170,13 +168,11 @@ class UserManager:
                 return langs
             print("Please enter at least one language.")
 
-    # 입력값 없이 Enter 누르면 그냥 'none'으로 저장
     @staticmethod
     def _input_allergy() -> str:
         raw = input("Allergy / health info (press Enter for 'none'): ").strip()
         return raw if raw else "none"
 
-    # 5개 기준 순서대로 출력하고 1-5점 점수 받기
     def _input_lifestyle(self) -> dict[str, int]:
         print("\n----- Lifestyle Questionnaire (Required) -----")
         answers = {}
@@ -188,7 +184,6 @@ class UserManager:
             answers[criterion] = self._input_int_range("Select (1-5): ", 1, 5)
         return answers
 
-    # 가장 중요한 3개 항목 순서대로 선택해서 리스트로 반환
     def _input_priorities(self) -> list[str]:
         print("\n----- Top 3 Matching Priorities -----")
         for idx, criterion in enumerate(CRITERIA, start=1):
@@ -206,12 +201,11 @@ class UserManager:
             priorities.append(selected)
         return priorities
 
-    # -------------------------------------------------------------------
-    # 핵심 기능: 회원가입, 로그인, 프로필 조회/수정/삭제
-    # -------------------------------------------------------------------
-
-    # 회원가입 (중복 학번 검사 + 필수 프로필 생성 후 users.json 저장)
+    # ------------------------------------------------------------------
+    # Core features: Sign up, Login, View, Edit, Delete
+    # ------------------------------------------------------------------
     def signup(self) -> dict | None:
+        """Register a new user with mandatory profile creation."""
         print("\n" + "=" * 40)
         print("           KU ROOMIE - SIGN UP")
         print("=" * 40)
@@ -259,8 +253,8 @@ class UserManager:
         print(f"\nWelcome, {name}! Your account and profile have been created.")
         return new_user
 
-    # 로그인 (성공 시 해당 user 딕셔너리 반환, 취소 시 None 반환)
     def login(self) -> dict | None:
+        """Authenticate a user and return the user dict, or None if cancelled."""
         print("\n" + "=" * 40)
         print("            KU ROOMIE - LOGIN")
         print("=" * 40)
@@ -285,8 +279,8 @@ class UserManager:
 
             print("Invalid Student ID or password. Please try again.\n")
 
-    # 내 프로필 보기 (비밀번호 제외, 생활습관 점수와 설명 함께 출력)
     def view_profile(self, user: dict) -> None:
+        """Display the current user's profile information."""
         print("\n" + "=" * 40)
         print("            MY PROFILE")
         print("=" * 40)
@@ -309,8 +303,8 @@ class UserManager:
         priorities = [CRITERIA_LABELS.get(c, c) for c in user.get("priority_top3", [])]
         print(f"\nTop 3 Priorities : {', '.join(priorities)}")
 
-    # 내 프로필 수정 (선택한 항목만 수정 후 즉시 users.json 저장)
     def edit_profile(self, user: dict) -> dict:
+        """Edit specific profile fields and save changes to data/users.json."""
         users = self.load_users()
         target = self.find_user(user["student_id"], users)
         if target is None:
@@ -364,8 +358,8 @@ class UserManager:
 
         return user
 
-    # 회원 탈퇴 ('DELETE' 입력 + 비밀번호 확인 후 users.json에서 삭제)
     def delete_profile(self, user: dict) -> bool:
+        """Delete the current user's account after confirmation. Returns True if deleted."""
         print("\n" + "=" * 40)
         print("          DELETE PROFILE")
         print("=" * 40)
@@ -387,8 +381,8 @@ class UserManager:
         print("Your account has been deleted.")
         return True
 
-    # 프로필 관리 메뉴 (조회/수정/삭제, 삭제 시 None 반환해 로그아웃 처리)
     def profile_menu(self, user: dict) -> dict | None:
+        """Profile management menu. Returns updated user dict, or None if deleted."""
         while True:
             print("\n" + "=" * 40)
             print("     KU ROOMIE - PROFILE MANAGEMENT")
@@ -412,35 +406,38 @@ class UserManager:
 
 
 # ----------------------------------------------------------------------
-# 다른 팀원 모듈 및 main.py에서 import해 쓰는 공개 함수들
+# Module-level public API required by other modules and main.py
 # ----------------------------------------------------------------------
 _manager = UserManager()
 
 
 def load_users() -> list[dict]:
+    """Return all registered user dicts from data/users.json."""
     return _manager.load_users()
 
 
 def save_users(users: list[dict]) -> None:
+    """Persist user list changes back to data/users.json."""
     _manager.save_users(users)
 
 
 def login() -> dict | None:
+    """Prompt user login and return the authenticated user dict (or None)."""
     return _manager.login()
 
 
 def signup() -> dict | None:
+    """Prompt user registration with mandatory profile creation."""
     return _manager.signup()
 
 
 def profile_menu(user: dict) -> dict | None:
+    """Run the profile management menu for the logged-in user."""
     return _manager.profile_menu(user)
 
 
-# ----------------------------------------------------------------------
-# 이 파일만 단독 실행할 때 사용하는 테스트 메뉴
-# ----------------------------------------------------------------------
 if __name__ == "__main__":
+    # Standalone test entry point for User Management
     current_user = None
     while True:
         print("\n=== User Management Test Menu ===")
