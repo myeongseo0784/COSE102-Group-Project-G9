@@ -129,7 +129,7 @@ def list_requests(id):
     for k, v in sender.items():
       if k in ("student_id", "password", "name"):
         continue
-      if k == "priority_top3":
+      if k in ("languages", "priority_top3"):
         v = ", ".join(v)
       print(f"\t{k} : {v}")
   return pending
