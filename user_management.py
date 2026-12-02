@@ -1,14 +1,10 @@
 """
 User Management Module (Suho)
-- Sign up (mandatory profile creation)
-- Login (returns the logged-in user dict)
+- Sign up 
+- Login 
 - View / Edit / Delete personal profile
 - Input validation and JSON persistence (data/users.json)
 
-Team Rules Followed:
-- Uses `student_id` as the primary key for every user.
-- Only this module reads or writes `data/users.json`; other modules use `load_users()`.
-- Uses `Path(__file__).parent / "data"` for portable file paths.
 """
 
 import json
