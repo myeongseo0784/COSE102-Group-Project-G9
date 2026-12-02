@@ -1,0 +1,2371 @@
+[
+  {
+    "student_id": "2024930541",
+    "password": "pw1234",
+    "name": "Oh Chaeyoung",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 5,
+    "noise_sensitivity": 3,
+    "study_habit": 4,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "cleanliness",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2023744883",
+    "password": "pw1234",
+    "name": "Zhang Hao",
+    "gender": "M",
+    "age": 25,
+    "nationality": "China",
+    "major": "Mathematics",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 2,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "study_habit",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2023591465",
+    "password": "pw1234",
+    "name": "Yang Woojin",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Mechanical Engineering",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 5,
+    "cleanliness": 4,
+    "noise_sensitivity": 4,
+    "study_habit": 1,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2026462351",
+    "password": "pw1234",
+    "name": "Seo Yejun",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 4,
+    "noise_sensitivity": 3,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "study_habit",
+      "sleep_schedule",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2026428993",
+    "password": "pw1234",
+    "name": "Emma Johnson",
+    "gender": "F",
+    "age": 24,
+    "nationality": "USA",
+    "major": "Psychology",
+    "languages": [
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 3,
+    "cleanliness": 3,
+    "noise_sensitivity": 5,
+    "study_habit": 4,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "cleanliness",
+      "noise_sensitivity",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2024164879",
+    "password": "pw1234",
+    "name": "Jung Haeun",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 2,
+    "noise_sensitivity": 1,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "study_habit",
+      "cleanliness",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2023524707",
+    "password": "pw1234",
+    "name": "John Smith",
+    "gender": "M",
+    "age": 25,
+    "nationality": "USA",
+    "major": "Media & Communication",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 4,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "study_habit",
+      "temperature_pref",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2023999398",
+    "password": "pw1234",
+    "name": "Choi Siwoo",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 1,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "noise_sensitivity",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2023424620",
+    "password": "pw1234",
+    "name": "Han Jiyu",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "pet fur",
+    "sleep_schedule": 5,
+    "cleanliness": 1,
+    "noise_sensitivity": 4,
+    "study_habit": 5,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "sleep_schedule",
+      "noise_sensitivity",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025177103",
+    "password": "pw1234",
+    "name": "Song Jiyu",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 5,
+    "noise_sensitivity": 1,
+    "study_habit": 2,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "study_habit",
+      "noise_sensitivity",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025361736",
+    "password": "pw1234",
+    "name": "Shin Yuna",
+    "gender": "F",
+    "age": 19,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 5,
+    "noise_sensitivity": 4,
+    "study_habit": 5,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025705748",
+    "password": "pw1234",
+    "name": "Moon Somin",
+    "gender": "F",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 4,
+    "noise_sensitivity": 4,
+    "study_habit": 3,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "temperature_pref",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2023552855",
+    "password": "pw1234",
+    "name": "Lee Jiho",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 1,
+    "cleanliness": 5,
+    "noise_sensitivity": 5,
+    "study_habit": 5,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2023196214",
+    "password": "pw1234",
+    "name": "Lim Dongwook",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Biotechnology",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 3,
+    "noise_sensitivity": 2,
+    "study_habit": 3,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "noise_sensitivity",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2026145767",
+    "password": "pw1234",
+    "name": "Ahn Eunwoo",
+    "gender": "M",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 4,
+    "cleanliness": 4,
+    "noise_sensitivity": 2,
+    "study_habit": 4,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "cleanliness",
+      "noise_sensitivity",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023368355",
+    "password": "pw1234",
+    "name": "Ahn Suhyun",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 5,
+    "cleanliness": 5,
+    "noise_sensitivity": 4,
+    "study_habit": 1,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "cleanliness",
+      "noise_sensitivity",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2026240440",
+    "password": "pw1234",
+    "name": "Park Jiwoo",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Biotechnology",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 1,
+    "study_habit": 5,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "cleanliness",
+      "noise_sensitivity",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2023711868",
+    "password": "pw1234",
+    "name": "Zhang Mei",
+    "gender": "F",
+    "age": 25,
+    "nationality": "China",
+    "major": "Biotechnology",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 1,
+    "noise_sensitivity": 5,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025670913",
+    "password": "pw1234",
+    "name": "Hwang Donghyun",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 2,
+    "noise_sensitivity": 1,
+    "study_habit": 4,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "cleanliness",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2023974190",
+    "password": "pw1234",
+    "name": "Choi Doyun",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Mechanical Engineering",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 2,
+    "noise_sensitivity": 4,
+    "study_habit": 4,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "noise_sensitivity",
+      "sleep_schedule",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2024269834",
+    "password": "pw1234",
+    "name": "Jung Jiyu",
+    "gender": "F",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 3,
+    "study_habit": 2,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "noise_sensitivity",
+      "cleanliness",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2023350021",
+    "password": "pw1234",
+    "name": "Jung Harin",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Media & Communication",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 5,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "temperature_pref",
+      "cleanliness",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2024265056",
+    "password": "pw1234",
+    "name": "Tanaka Haruto",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Japan",
+    "major": "Mechanical Engineering",
+    "languages": [
+      "Japanese",
+      "English",
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 4,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "noise_sensitivity",
+      "cleanliness",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025689318",
+    "password": "pw1234",
+    "name": "Nguyen Thi Lan",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Vietnam",
+    "major": "Statistics",
+    "languages": [
+      "Vietnamese",
+      "English",
+      "Korean"
+    ],
+    "allergy": "pollen",
+    "sleep_schedule": 2,
+    "cleanliness": 2,
+    "noise_sensitivity": 1,
+    "study_habit": 5,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "cleanliness",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2023965322",
+    "password": "pw1234",
+    "name": "Hwang Suhyun",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "pet fur",
+    "sleep_schedule": 5,
+    "cleanliness": 3,
+    "noise_sensitivity": 2,
+    "study_habit": 5,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2023573962",
+    "password": "pw1234",
+    "name": "Kang Minjun",
+    "gender": "M",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 5,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 1,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "study_habit",
+      "temperature_pref",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025575755",
+    "password": "pw1234",
+    "name": "Shin Joonyoung",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Electrical Engineering",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 1,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 4,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025203896",
+    "password": "pw1234",
+    "name": "Yoon Harin",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "study_habit",
+      "sleep_schedule",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025633590",
+    "password": "pw1234",
+    "name": "Han Seojun",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Media & Communication",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "cleanliness",
+      "temperature_pref",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2025862712",
+    "password": "pw1234",
+    "name": "Carlos Rivera",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Mexico",
+    "major": "Economics",
+    "languages": [
+      "Spanish"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 3,
+    "noise_sensitivity": 2,
+    "study_habit": 2,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "cleanliness",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025915922",
+    "password": "pw1234",
+    "name": "Han Somin",
+    "gender": "F",
+    "age": 24,
+    "nationality": "Korea",
+    "major": "Biotechnology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "study_habit",
+      "noise_sensitivity",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2023906066",
+    "password": "pw1234",
+    "name": "Wang Fang",
+    "gender": "F",
+    "age": 24,
+    "nationality": "China",
+    "major": "Statistics",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 1,
+    "cleanliness": 2,
+    "noise_sensitivity": 4,
+    "study_habit": 2,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "study_habit",
+      "temperature_pref",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023514991",
+    "password": "pw1234",
+    "name": "Ahmed Hassan",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Egypt",
+    "major": "Psychology",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 2,
+    "cleanliness": 1,
+    "noise_sensitivity": 5,
+    "study_habit": 1,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "temperature_pref",
+      "cleanliness",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025800280",
+    "password": "pw1234",
+    "name": "Han Soyeon",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 3,
+    "cleanliness": 3,
+    "noise_sensitivity": 2,
+    "study_habit": 2,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023201913",
+    "password": "pw1234",
+    "name": "Shin Seungjae",
+    "gender": "M",
+    "age": 24,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 3,
+    "noise_sensitivity": 5,
+    "study_habit": 4,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2025910208",
+    "password": "pw1234",
+    "name": "Seo Donghyun",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 5,
+    "cleanliness": 3,
+    "noise_sensitivity": 1,
+    "study_habit": 3,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "study_habit",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2026586490",
+    "password": "pw1234",
+    "name": "Liu Yang",
+    "gender": "M",
+    "age": 23,
+    "nationality": "China",
+    "major": "Architecture",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "allergy": "pollen",
+    "sleep_schedule": 5,
+    "cleanliness": 3,
+    "noise_sensitivity": 3,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2023390743",
+    "password": "pw1234",
+    "name": "Lee Joonyoung",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 3,
+    "cleanliness": 2,
+    "noise_sensitivity": 1,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "sleep_schedule",
+      "noise_sensitivity",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2026755788",
+    "password": "pw1234",
+    "name": "Moon Joonyoung",
+    "gender": "M",
+    "age": 19,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 2,
+    "noise_sensitivity": 3,
+    "study_habit": 4,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "temperature_pref",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2025733039",
+    "password": "pw1234",
+    "name": "Park Minseok",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "pet fur",
+    "sleep_schedule": 5,
+    "cleanliness": 5,
+    "noise_sensitivity": 1,
+    "study_habit": 3,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "sleep_schedule",
+      "cleanliness",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025858889",
+    "password": "pw1234",
+    "name": "Han Sera",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 3,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "study_habit",
+      "cleanliness",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2026324993",
+    "password": "pw1234",
+    "name": "Choi Minseo",
+    "gender": "F",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 1,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023850827",
+    "password": "pw1234",
+    "name": "Han Daeun",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 1,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "noise_sensitivity",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2026352422",
+    "password": "pw1234",
+    "name": "Bae Eunji",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 4,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025903531",
+    "password": "pw1234",
+    "name": "Seo Soyeon",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Biotechnology",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 2,
+    "noise_sensitivity": 5,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2026256175",
+    "password": "pw1234",
+    "name": "Sato Yui",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Japan",
+    "major": "Political Science",
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 4,
+    "noise_sensitivity": 5,
+    "study_habit": 3,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "noise_sensitivity",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2024989894",
+    "password": "pw1234",
+    "name": "Oh Soyeon",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 2,
+    "noise_sensitivity": 3,
+    "study_habit": 3,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2026699704",
+    "password": "pw1234",
+    "name": "Han Hajun",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 3,
+    "study_habit": 1,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025867934",
+    "password": "pw1234",
+    "name": "Bae Jaewon",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 4,
+    "cleanliness": 2,
+    "noise_sensitivity": 2,
+    "study_habit": 2,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2024589131",
+    "password": "pw1234",
+    "name": "Kim Jisoo",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 1,
+    "noise_sensitivity": 3,
+    "study_habit": 4,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "study_habit",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2025935012",
+    "password": "pw1234",
+    "name": "Michael Brown",
+    "gender": "M",
+    "age": 24,
+    "nationality": "USA",
+    "major": "Electrical Engineering",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 4,
+    "noise_sensitivity": 1,
+    "study_habit": 1,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "noise_sensitivity",
+      "sleep_schedule",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025355400",
+    "password": "pw1234",
+    "name": "Seo Yujin",
+    "gender": "M",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 2,
+    "noise_sensitivity": 5,
+    "study_habit": 2,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "noise_sensitivity",
+      "cleanliness",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2024565776",
+    "password": "pw1234",
+    "name": "Bae Soyeon",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 2,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 2,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2026144412",
+    "password": "pw1234",
+    "name": "Choi Hayoung",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Political Science",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 1,
+    "study_habit": 4,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2025475876",
+    "password": "pw1234",
+    "name": "Choi Yejun",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 4,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 2,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2024102805",
+    "password": "pw1234",
+    "name": "Kwon Siwoo",
+    "gender": "M",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Media & Communication",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 2,
+    "noise_sensitivity": 3,
+    "study_habit": 3,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "cleanliness",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025338536",
+    "password": "pw1234",
+    "name": "Kwon Doyun",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Electrical Engineering",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 2,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "sleep_schedule",
+      "noise_sensitivity",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2026258787",
+    "password": "pw1234",
+    "name": "Li Xiaoyu",
+    "gender": "F",
+    "age": 24,
+    "nationality": "China",
+    "major": "Political Science",
+    "languages": [
+      "Chinese",
+      "English",
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 2,
+    "noise_sensitivity": 5,
+    "study_habit": 2,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "noise_sensitivity",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025116547",
+    "password": "pw1234",
+    "name": "Oh Jaewon",
+    "gender": "M",
+    "age": 19,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 4,
+    "cleanliness": 5,
+    "noise_sensitivity": 1,
+    "study_habit": 1,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "study_habit",
+      "noise_sensitivity",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2024844261",
+    "password": "pw1234",
+    "name": "Ahn Jiho",
+    "gender": "M",
+    "age": 24,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 4,
+    "cleanliness": 1,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "cleanliness",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2026587002",
+    "password": "pw1234",
+    "name": "Kang Suhyun",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 2,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025221552",
+    "password": "pw1234",
+    "name": "Shin Yejun",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 4,
+    "noise_sensitivity": 4,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "temperature_pref",
+      "noise_sensitivity",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025234568",
+    "password": "pw1234",
+    "name": "Han Chaewon",
+    "gender": "F",
+    "age": 24,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "pollen",
+    "sleep_schedule": 2,
+    "cleanliness": 2,
+    "noise_sensitivity": 4,
+    "study_habit": 5,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "sleep_schedule",
+      "cleanliness",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2026505426",
+    "password": "pw1234",
+    "name": "Song Areum",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Media & Communication",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 4,
+    "cleanliness": 3,
+    "noise_sensitivity": 5,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "study_habit",
+      "sleep_schedule",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2026664742",
+    "password": "pw1234",
+    "name": "Song Jihoon",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 5,
+    "cleanliness": 4,
+    "noise_sensitivity": 4,
+    "study_habit": 3,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023461939",
+    "password": "pw1234",
+    "name": "Nguyen Duc Minh",
+    "gender": "M",
+    "age": 25,
+    "nationality": "Vietnam",
+    "major": "Media & Communication",
+    "languages": [
+      "Vietnamese",
+      "English",
+      "Korean"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 2,
+    "study_habit": 4,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "sleep_schedule",
+      "temperature_pref",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2023908977",
+    "password": "pw1234",
+    "name": "Shin Areum",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Business Administration",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 5,
+    "noise_sensitivity": 3,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "study_habit",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2024324597",
+    "password": "pw1234",
+    "name": "Kwon Hayoung",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 2,
+    "noise_sensitivity": 1,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2025396635",
+    "password": "pw1234",
+    "name": "Yang Hyewon",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "pollen",
+    "sleep_schedule": 1,
+    "cleanliness": 3,
+    "noise_sensitivity": 1,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "temperature_pref",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025964749",
+    "password": "pw1234",
+    "name": "Kim Jaewon",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Statistics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 1,
+    "study_habit": 2,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "study_habit",
+      "noise_sensitivity",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2025744274",
+    "password": "pw1234",
+    "name": "Park Eunji",
+    "gender": "F",
+    "age": 24,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 2,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "temperature_pref",
+      "noise_sensitivity",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2026446337",
+    "password": "pw1234",
+    "name": "Anna Muller",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Germany",
+    "major": "Computer Science",
+    "languages": [
+      "German",
+      "English",
+      "Korean"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 2,
+    "cleanliness": 4,
+    "noise_sensitivity": 4,
+    "study_habit": 4,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025175576",
+    "password": "pw1234",
+    "name": "Wang Lei",
+    "gender": "M",
+    "age": 22,
+    "nationality": "China",
+    "major": "Computer Science",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 3,
+    "noise_sensitivity": 5,
+    "study_habit": 4,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "study_habit",
+      "temperature_pref",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2026513697",
+    "password": "pw1234",
+    "name": "Sofia Garcia",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Spain",
+    "major": "Mechanical Engineering",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 3,
+    "study_habit": 4,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "study_habit",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2026114594",
+    "password": "pw1234",
+    "name": "Hwang Taehyun",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Media & Communication",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 5,
+    "noise_sensitivity": 4,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023614084",
+    "password": "pw1234",
+    "name": "Yoon Dongwook",
+    "gender": "M",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Electrical Engineering",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2025891638",
+    "password": "pw1234",
+    "name": "Yang Yerin",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 1,
+    "noise_sensitivity": 1,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "noise_sensitivity",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2024736553",
+    "password": "pw1234",
+    "name": "Kang Yejun",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 3,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "noise_sensitivity",
+      "study_habit",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2025597960",
+    "password": "pw1234",
+    "name": "Dang Hong Anh",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Vietnam",
+    "major": "Biotechnology",
+    "languages": [
+      "Vietnamese",
+      "English"
+    ],
+    "allergy": "pollen",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 5,
+    "study_habit": 4,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "temperature_pref",
+      "cleanliness",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2026781403",
+    "password": "pw1234",
+    "name": "Shin Sungmin",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "dust",
+    "sleep_schedule": 4,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 5,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025739717",
+    "password": "pw1234",
+    "name": "Kim Joonyoung",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 4,
+    "noise_sensitivity": 1,
+    "study_habit": 2,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "sleep_schedule",
+      "noise_sensitivity",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2026518098",
+    "password": "pw1234",
+    "name": "Kang Joonyoung",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 3,
+    "noise_sensitivity": 3,
+    "study_habit": 2,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "temperature_pref",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2026466566",
+    "password": "pw1234",
+    "name": "Seo Sera",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 3,
+    "noise_sensitivity": 2,
+    "study_habit": 4,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "noise_sensitivity",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2023509420",
+    "password": "pw1234",
+    "name": "Yang Chaeyoung",
+    "gender": "F",
+    "age": 19,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 3,
+    "noise_sensitivity": 1,
+    "study_habit": 3,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "noise_sensitivity",
+      "cleanliness",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2024621841",
+    "password": "pw1234",
+    "name": "Jung Yujin",
+    "gender": "M",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 4,
+    "noise_sensitivity": 3,
+    "study_habit": 1,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "noise_sensitivity",
+      "cleanliness",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2024405420",
+    "password": "pw1234",
+    "name": "Park Hayoung",
+    "gender": "F",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 5,
+    "cleanliness": 4,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "noise_sensitivity",
+      "sleep_schedule",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2026365618",
+    "password": "pw1234",
+    "name": "Lee Jisoo",
+    "gender": "F",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Mechanical Engineering",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 3,
+    "noise_sensitivity": 3,
+    "study_habit": 1,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "study_habit",
+      "temperature_pref",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2024671971",
+    "password": "pw1234",
+    "name": "Hwang Jisoo",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Electrical Engineering",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 5,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025773088",
+    "password": "pw1234",
+    "name": "Han Yujeong",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Economics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 4,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 1,
+    "temperature_pref": 1,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2023845957",
+    "password": "pw1234",
+    "name": "Jo Haeun",
+    "gender": "F",
+    "age": 20,
+    "nationality": "Korea",
+    "major": "Mechanical Engineering",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 2,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 5,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "study_habit",
+      "sleep_schedule",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2026856086",
+    "password": "pw1234",
+    "name": "Park Jihoon",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Political Science",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 1,
+    "noise_sensitivity": 5,
+    "study_habit": 5,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "cleanliness",
+      "study_habit",
+      "sleep_schedule"
+    ]
+  },
+  {
+    "student_id": "2025321494",
+    "password": "pw1234",
+    "name": "Chen Wei",
+    "gender": "M",
+    "age": 21,
+    "nationality": "China",
+    "major": "Psychology",
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 4,
+    "noise_sensitivity": 4,
+    "study_habit": 2,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "study_habit",
+      "cleanliness",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2026204555",
+    "password": "pw1234",
+    "name": "Choi Taehyun",
+    "gender": "M",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Computer Science",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "asthma",
+    "sleep_schedule": 2,
+    "cleanliness": 4,
+    "noise_sensitivity": 2,
+    "study_habit": 1,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2025517500",
+    "password": "pw1234",
+    "name": "Choi Soyeon",
+    "gender": "F",
+    "age": 23,
+    "nationality": "Korea",
+    "major": "Mathematics",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 5,
+    "noise_sensitivity": 1,
+    "study_habit": 2,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "sleep_schedule",
+      "study_habit",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2024812048",
+    "password": "pw1234",
+    "name": "Shin Eunji",
+    "gender": "F",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 5,
+    "temperature_pref": 3,
+    "priority_top3": [
+      "study_habit",
+      "noise_sensitivity",
+      "temperature_pref"
+    ]
+  },
+  {
+    "student_id": "2025130359",
+    "password": "pw1234",
+    "name": "Bae Kyungho",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Psychology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 1,
+    "cleanliness": 2,
+    "noise_sensitivity": 2,
+    "study_habit": 5,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "sleep_schedule",
+      "cleanliness",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2024545790",
+    "password": "pw1234",
+    "name": "Seo Taeyang",
+    "gender": "M",
+    "age": 21,
+    "nationality": "Korea",
+    "major": "Architecture",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 3,
+    "cleanliness": 2,
+    "noise_sensitivity": 1,
+    "study_habit": 1,
+    "temperature_pref": 2,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "cleanliness"
+    ]
+  },
+  {
+    "student_id": "2026391668",
+    "password": "pw1234",
+    "name": "Hwang Hyunwoo",
+    "gender": "M",
+    "age": 25,
+    "nationality": "Korea",
+    "major": "Biotechnology",
+    "languages": [
+      "Korean",
+      "English"
+    ],
+    "allergy": "pet fur",
+    "sleep_schedule": 4,
+    "cleanliness": 1,
+    "noise_sensitivity": 4,
+    "study_habit": 3,
+    "temperature_pref": 4,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "study_habit"
+    ]
+  },
+  {
+    "student_id": "2023467121",
+    "password": "pw1234",
+    "name": "Moon Minseok",
+    "gender": "M",
+    "age": 22,
+    "nationality": "Korea",
+    "major": "Electrical Engineering",
+    "languages": [
+      "Korean"
+    ],
+    "allergy": "peanut",
+    "sleep_schedule": 3,
+    "cleanliness": 5,
+    "noise_sensitivity": 2,
+    "study_habit": 4,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "temperature_pref",
+      "sleep_schedule",
+      "noise_sensitivity"
+    ]
+  },
+  {
+    "student_id": "2025335790",
+    "password": "pw1234",
+    "name": "Fatima Khan",
+    "gender": "F",
+    "age": 21,
+    "nationality": "Pakistan",
+    "major": "Statistics",
+    "languages": [
+      "Urdu"
+    ],
+    "allergy": "none",
+    "sleep_schedule": 4,
+    "cleanliness": 3,
+    "noise_sensitivity": 4,
+    "study_habit": 3,
+    "temperature_pref": 5,
+    "priority_top3": [
+      "noise_sensitivity",
+      "temperature_pref",
+      "sleep_schedule"
+    ]
+  }
+]
