@@ -1,4 +1,4 @@
-""" 
+"""
 Community and Communication Module
 - Notice board
 - Matching status
@@ -51,7 +51,7 @@ def notice_board():
   posts.sort(key=lambda p: p["date"], reverse=True)
   if not posts:
     return
-  
+
   page = 1
   while True:
     print("\n")
@@ -86,7 +86,7 @@ def get_status(id):
 
 def count_pending(id):
   count = 0
-  for r in _load_data(REQUESTS): 
+  for r in _load_data(REQUESTS):
     if r["status"] == "pending" and id == r["to"]:
       count += 1
   return count
@@ -103,14 +103,14 @@ def send_request(user, target):
   if get_status(tar_id) == "matched":
     print(f"{target['name']} is already matched.")
     return
-  
-  requests = _load_data(REQUESTS) 
+
+  requests = _load_data(REQUESTS)
 
   for r in requests:
     if r["status"] == "pending" and my_id in (r["from"], r["to"]) and tar_id in (r["from"], r["to"]):
       print(f"A pending request with {target['name']} already exists.")
       return
-  
+
   req_id = max([r["request_id"] for r in requests], default=0) + 1
   requests.append({"request_id": req_id, "from": my_id, "to": tar_id, "status": "pending", "when": _get_time()})
   _save_data(REQUESTS, requests)
@@ -121,14 +121,16 @@ def send_request(user, target):
 def list_requests(id):
   requests = _load_data(REQUESTS)
   pending = [r for r in requests if r["status"] == "pending" and r["to"] == id]
-  
-  print(f"{'='*20} Received Request {'='*20}")
+
+  print(f"\n{'='*20} Received Request {'='*20}")
   for i, r in enumerate(pending, 1):
     sender = _get_user(r["from"])
-    print(f"[{i}] Request from {sender['name']}")
+    print(f"\n[{i}] Request from {sender['name']}")
     for k, v in sender.items():
       if k in ("student_id", "password", "name"):
         continue
+      if k == "priority_top3":
+        v = ", ".join(v)
       print(f"\t{k} : {v}")
   return pending
 
@@ -137,7 +139,7 @@ def respond_requests(id, pending):
     if not pending:
       print("No pending requests.")
       return
-    
+
     mode = input("\n[a] accept mode\t[r] reject mode\t [x] exit\n")
     if mode == "a":
       choice = input("\n[Enter the request number] accept [x] exit\n")
@@ -148,7 +150,7 @@ def respond_requests(id, pending):
         return
       else:
         print("Invalid input. Please try again.")
-    
+
     elif mode == "r":
       choice = input("\n[Enter the request number] reject [a] reject all [x] exit\n")
       if choice == "x":
@@ -162,7 +164,7 @@ def respond_requests(id, pending):
         pending = list_requests(id)
       else:
         print("Invalid input. Please try again.")
-    
+
     elif mode == "x":
       return
     else:
@@ -177,7 +179,7 @@ def accept_request(r):
     elif other["status"] == "pending" and (other["from"] in pair or other["to"] in pair):
       other["status"] = "cancelled"
   _save_data(REQUESTS, requests)
-  print(f"Request from {_get_user(r['from'])['name']} accepted.")
+  print(f"\nRequest from {_get_user(r['from'])['name']} accepted.")
 
 def reject_request(r):
   requests = _load_data(REQUESTS)
@@ -185,7 +187,7 @@ def reject_request(r):
     if other["request_id"] == r["request_id"]:
       other["status"] = "rejected"
   _save_data(REQUESTS, requests)
-  print(f"Request from {_get_user(r['from'])['name']} rejected.")
+  print(f"\nRequest from {_get_user(r['from'])['name']} rejected.")
 
 def notification(id):
   n = count_pending(id)
