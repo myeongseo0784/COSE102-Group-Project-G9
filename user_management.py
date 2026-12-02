@@ -72,7 +72,7 @@ QUESTIONS = {
 
 
 # -------------------------------------------------------------------
-# 유저 데이터 입력/조회 (회원가입 + 로그인)
+# 유저 데이터 입력/조회 (회원가입 + 로그인 + 프로필 관리)
 # -------------------------------------------------------------------
 class UserManager:
 
@@ -104,7 +104,7 @@ class UserManager:
         return None
 
     # -------------------------------------------------------------------
-    # 특성값 입력받기
+    # 특성값 입력받기 및 입력값 검증
     # -------------------------------------------------------------------
 
     # 공백, 빈값 넣으면 다시 입력받도록
@@ -205,4 +205,266 @@ class UserManager:
                 continue
             priorities.append(selected)
         return priorities
-    # ------------------------------------------------------------------
+
+    # -------------------------------------------------------------------
+    # 핵심 기능: 회원가입, 로그인, 프로필 조회/수정/삭제
+    # -------------------------------------------------------------------
+
+    # 회원가입 (중복 학번 검사 + 필수 프로필 생성 후 users.json 저장)
+    def signup(self) -> dict | None:
+        print("\n" + "=" * 40)
+        print("           KU ROOMIE - SIGN UP")
+        print("=" * 40)
+
+        users = self.load_users()
+
+        while True:
+            student_id = self._input_student_id()
+            if self.find_user(student_id, users) is not None:
+                print("This Student ID is already registered.")
+                retry = input("Try another ID? (y/n): ").strip().lower()
+                if retry != "y":
+                    print("Sign up cancelled.")
+                    return None
+            else:
+                break
+
+        password = self._input_password()
+        name = self._input_non_empty("Name: ")
+        gender = self._input_gender()
+        age = self._input_int_range("Age (17-100): ", 17, 100)
+        nationality = self._input_non_empty("Nationality: ")
+        major = self._input_non_empty("Major: ")
+        languages = self._input_languages()
+        allergy = self._input_allergy()
+        lifestyle = self._input_lifestyle()
+        priority_top3 = self._input_priorities()
+
+        new_user = {
+            "student_id": student_id,
+            "password": password,
+            "name": name,
+            "gender": gender,
+            "age": age,
+            "nationality": nationality,
+            "major": major,
+            "languages": languages,
+            "allergy": allergy,
+            **lifestyle,
+            "priority_top3": priority_top3,
+        }
+
+        users.append(new_user)
+        self.save_users(users)
+        print(f"\nWelcome, {name}! Your account and profile have been created.")
+        return new_user
+
+    # 로그인 (성공 시 해당 user 딕셔너리 반환, 취소 시 None 반환)
+    def login(self) -> dict | None:
+        print("\n" + "=" * 40)
+        print("            KU ROOMIE - LOGIN")
+        print("=" * 40)
+
+        users = self.load_users()
+        if not users:
+            print("No registered users found. Please sign up first.")
+            return None
+
+        while True:
+            student_id = input("Student ID (or 'x' to cancel): ").strip()
+            if student_id.lower() == "x":
+                print("Login cancelled.")
+                return None
+
+            password = input("Password: ").strip()
+            user = self.find_user(student_id, users)
+
+            if user is not None and user.get("password") == password:
+                print(f"\nLogin successful! Welcome back, {user['name']}.")
+                return user
+
+            print("Invalid Student ID or password. Please try again.\n")
+
+    # 내 프로필 보기 (비밀번호 제외, 생활습관 점수와 설명 함께 출력)
+    def view_profile(self, user: dict) -> None:
+        print("\n" + "=" * 40)
+        print("            MY PROFILE")
+        print("=" * 40)
+        print(f"Student ID   : {user['student_id']}")
+        print(f"Name         : {user['name']}")
+        print(f"Gender       : {user['gender']}")
+        print(f"Age          : {user['age']}")
+        print(f"Nationality  : {user['nationality']}")
+        print(f"Major        : {user['major']}")
+        print(f"Languages    : {', '.join(user.get('languages', []))}")
+        print(f"Allergy      : {user.get('allergy', 'none')}")
+
+        print("\n--- Lifestyle Preferences ---")
+        for criterion in CRITERIA:
+            score = user.get(criterion, 3)
+            label = CRITERIA_LABELS[criterion]
+            desc = QUESTIONS[criterion][1][score - 1] if 1 <= score <= 5 else "N/A"
+            print(f"{label:23s}: {score}/5 ({desc})")
+
+        priorities = [CRITERIA_LABELS.get(c, c) for c in user.get("priority_top3", [])]
+        print(f"\nTop 3 Priorities : {', '.join(priorities)}")
+
+    # 내 프로필 수정 (선택한 항목만 수정 후 즉시 users.json 저장)
+    def edit_profile(self, user: dict) -> dict:
+        users = self.load_users()
+        target = self.find_user(user["student_id"], users)
+        if target is None:
+            print("Error: User record not found.")
+            return user
+
+        while True:
+            print("\n" + "=" * 40)
+            print("           EDIT PROFILE")
+            print("=" * 40)
+            print("1. Password")
+            print("2. Name")
+            print("3. Gender")
+            print("4. Age")
+            print("5. Nationality")
+            print("6. Major")
+            print("7. Languages")
+            print("8. Allergy")
+            print("9. Lifestyle Questionnaire")
+            print("10. Top 3 Priorities")
+            print("0. Save & Back")
+
+            choice = self._input_int_range("\nSelect field to edit (0-10): ", 0, 10)
+
+            if choice == 0:
+                break
+            elif choice == 1:
+                target["password"] = self._input_password("New password (min 4 chars): ")
+            elif choice == 2:
+                target["name"] = self._input_non_empty("New name: ")
+            elif choice == 3:
+                target["gender"] = self._input_gender()
+            elif choice == 4:
+                target["age"] = self._input_int_range("New age (17-100): ", 17, 100)
+            elif choice == 5:
+                target["nationality"] = self._input_non_empty("New nationality: ")
+            elif choice == 6:
+                target["major"] = self._input_non_empty("New major: ")
+            elif choice == 7:
+                target["languages"] = self._input_languages()
+            elif choice == 8:
+                target["allergy"] = self._input_allergy()
+            elif choice == 9:
+                target.update(self._input_lifestyle())
+            elif choice == 10:
+                target["priority_top3"] = self._input_priorities()
+
+            self.save_users(users)
+            user.update(target)
+            print("Profile updated and saved.")
+
+        return user
+
+    # 회원 탈퇴 ('DELETE' 입력 + 비밀번호 확인 후 users.json에서 삭제)
+    def delete_profile(self, user: dict) -> bool:
+        print("\n" + "=" * 40)
+        print("          DELETE PROFILE")
+        print("=" * 40)
+        print("Warning: This action will permanently delete your account.")
+
+        confirm = input("Type 'DELETE' to confirm (or anything else to cancel): ").strip()
+        if confirm != "DELETE":
+            print("Account deletion cancelled.")
+            return False
+
+        password = input("Enter your password to verify: ").strip()
+        if password != user.get("password"):
+            print("Incorrect password. Account deletion cancelled.")
+            return False
+
+        users = self.load_users()
+        updated_users = [u for u in users if u.get("student_id") != user["student_id"]]
+        self.save_users(updated_users)
+        print("Your account has been deleted.")
+        return True
+
+    # 프로필 관리 메뉴 (조회/수정/삭제, 삭제 시 None 반환해 로그아웃 처리)
+    def profile_menu(self, user: dict) -> dict | None:
+        while True:
+            print("\n" + "=" * 40)
+            print("     KU ROOMIE - PROFILE MANAGEMENT")
+            print("=" * 40)
+            print("1. View My Profile")
+            print("2. Edit My Profile")
+            print("3. Delete My Account")
+            print("0. Back to Main Menu")
+
+            choice = self._input_int_range("\nSelect an option (0-3): ", 0, 3)
+
+            if choice == 1:
+                self.view_profile(user)
+            elif choice == 2:
+                user = self.edit_profile(user)
+            elif choice == 3:
+                if self.delete_profile(user):
+                    return None
+            elif choice == 0:
+                return user
+
+
+# ----------------------------------------------------------------------
+# 다른 팀원 모듈 및 main.py에서 import해 쓰는 공개 함수들
+# ----------------------------------------------------------------------
+_manager = UserManager()
+
+
+def load_users() -> list[dict]:
+    return _manager.load_users()
+
+
+def save_users(users: list[dict]) -> None:
+    _manager.save_users(users)
+
+
+def login() -> dict | None:
+    return _manager.login()
+
+
+def signup() -> dict | None:
+    return _manager.signup()
+
+
+def profile_menu(user: dict) -> dict | None:
+    return _manager.profile_menu(user)
+
+
+# ----------------------------------------------------------------------
+# 이 파일만 단독 실행할 때 사용하는 테스트 메뉴
+# ----------------------------------------------------------------------
+if __name__ == "__main__":
+    current_user = None
+    while True:
+        print("\n=== User Management Test Menu ===")
+        if current_user is None:
+            print("1. Sign Up")
+            print("2. Login")
+            print("0. Exit")
+            sel = UserManager._input_int_range("Select: ", 0, 2)
+            if sel == 1:
+                current_user = signup()
+            elif sel == 2:
+                current_user = login()
+            elif sel == 0:
+                break
+        else:
+            print(f"Logged in as: {current_user['name']} ({current_user['student_id']})")
+            print("1. Profile Management")
+            print("2. Logout")
+            print("0. Exit")
+            sel = UserManager._input_int_range("Select: ", 0, 2)
+            if sel == 1:
+                current_user = profile_menu(current_user)
+            elif sel == 2:
+                current_user = None
+                print("Logged out.")
+            elif sel == 0:
+                break
