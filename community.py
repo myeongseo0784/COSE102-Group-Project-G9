@@ -39,7 +39,7 @@ PAGE = 5
 
 def _show_posts(posts, page, total):
   print(f"{'='*20} Notice Board ({page}/{total}) {'='*20}")
-  for i in range(1, PAGE+1):
+  for i in range(0, PAGE+1):
     if ((page-1)*PAGE+i)<len(posts):
       p = posts[(page-1)*PAGE+i]
       print(f"\n[{p['post_id']}] {p['date']}  |  {p['category']}")
