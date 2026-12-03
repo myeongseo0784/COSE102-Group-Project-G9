@@ -1,0 +1,178 @@
+{
+    "dormitories": [
+        {
+            "id": 1,
+            "name": "Frontier Dormitory",
+
+            "general_information": {
+                "location": "145, Anam-ro, Seongbuk-gu, Seoul, Republic of Korea",
+                "gfa": "16,193.66 m²",
+                "structure": "Reinforced Concrete",
+                "floors": "Basement and 7 above-ground 2 floors"
+            },
+
+            "floor_guide": [
+                {
+                    "floor": "7F",
+                    "facilities": [
+                        "Men's rooms M701-M728",
+                        "Women's rooms W701-W743"
+                    ]
+                },
+                {
+                    "floor": "6F",
+                    "facilities": [
+                        "Men's rooms M601-M633",
+                        "Women's rooms W601-W630"
+                    ]
+                },
+                {
+                    "floor": "5F",
+                    "facilities": [
+                        "Men's rooms M501-M532",
+                        "Women's rooms W501-W543"
+                    ]
+                },
+                {
+                    "floor": "4F",
+                    "facilities": [
+                        "Men's rooms M401-M433",
+                        "Women's rooms W401-W443"
+                    ]
+                },
+                {
+                    "floor": "3F",
+                    "facilities": [
+                        "Men's rooms M301-M333",
+                        "Women's rooms W301-W343"
+                    ]
+                },
+                {
+                    "floor": "2F",
+                    "facilities": [
+                        "Men's rooms M201-M227",
+                        "Women's rooms W201-W225"
+                    ]
+                },
+                {
+                    "floor": "1F",
+                    "facilities": [
+                        "Security Post",
+                        "Office of Resident Assistant Room (Guidance)",
+                        "Men's rooms M101-M115",
+                        "Women's rooms W101-W116"
+                    ]
+                },
+                {
+                    "floor": "B1F",
+                    "facilities": [
+                        "Auditorium",
+                        "Rental Space",
+                        "Study Room (Women)",
+                        "Women's Laundry Room",
+                        "Men's rooms BM101-BM111",
+                        "Women's rooms BW101-BW110"
+                    ]
+                },
+                {
+                    "floor": "B2F",
+                    "facilities": [
+                        "Machine Room",
+                        "Electricity Facility Room",
+                        "Security Staff Rest Area",
+                        "Maintenance Staff Rest Area",
+                        "Study Room (Men)",
+                        "Men's Laundry Room"
+                    ]
+                }
+            ],
+
+            "capacity": {
+                "male_students": {
+                    "maximum_residents": 414,
+                    "available_rooms": 209
+                },
+                "female_students": {
+                    "maximum_residents": 529,
+                    "available_rooms": 266
+                }
+            },
+
+            "room_types": [
+                {
+                    "type": "Double",
+                    "description": "Three loft bunk beds (desk, bookcase, drawer included), wardrobes, chairs and bathroom are placed in each room",
+                    "beds": 3,
+                    "available_rooms": 468,
+                    "floor_plan": null
+                },
+                {
+                    "type": "Disabled",
+                    "description": "Two single beds, desks, chairs, wardrobes and bathroom are placed in each room",
+                    "beds": 2,
+                    "available_rooms": 7,
+                    "floor_plan": null
+                }
+            ],
+
+            "rental_fees": [
+                {
+                    "semester": "Current Semester",
+                    "type": "Undergraduate",
+                    "room_type": "Double",
+                    "available_rooms": 468,
+                    "semester_fee_krw": 1684800,
+                    "nightly_fee_krw": 14400
+                },
+                {
+                    "semester": "Current Semester",
+                    "type": "Undergraduate",
+                    "room_type": "Disabled",
+                    "available_rooms": 7,
+                    "semester_fee_krw": 2082600,
+                    "nightly_fee_krw": 17800
+                }
+            ]
+        },
+
+        {
+            "id": 2,
+            "name": "Dormitory 2",
+            "general_information": {},
+            "floor_guide": [],
+            "capacity": {},
+            "room_types": [],
+            "rental_fees": []
+        },
+
+        {
+            "id": 3,
+            "name": "Dormitory 3",
+            "general_information": {},
+            "floor_guide": [],
+            "capacity": {},
+            "room_types": [],
+            "rental_fees": []
+        },
+
+        {
+            "id": 4,
+            "name": "Dormitory 4",
+            "general_information": {},
+            "floor_guide": [],
+            "capacity": {},
+            "room_types": [],
+            "rental_fees": []
+        },
+
+        {
+            "id": 5,
+            "name": "Dormitory 5",
+            "general_information": {},
+            "floor_guide": [],
+            "capacity": {},
+            "room_types": [],
+            "rental_fees": []
+        }
+    ]
+}
