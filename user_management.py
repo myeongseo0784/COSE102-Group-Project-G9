@@ -148,7 +148,8 @@ class UserManager:
     @staticmethod
     def _input_gender() -> str:
         while True:
-            gender = input("Gender (M/F): ").strip().upper()
+            print("\nGender")
+            gender = select("[M] Male", "[F] Female").upper()
             if gender in ("M", "F"):
                 return gender
             print("Invalid input. Please enter 'M' or 'F'.")
@@ -172,25 +173,25 @@ class UserManager:
         return raw if raw else "none"
 # 5개 기준 순서대로 출력하고 1-5점 점수 받기
     def _input_lifestyle(self) -> dict[str, int]:
-        print("\n----- Lifestyle Questionnaire (Required) -----")
+        title("Lifestyle Questionnaire")
         answers = {}
         for idx, criterion in enumerate(CRITERIA, start=1):
             question, options = QUESTIONS[criterion]
             print(f"\nQ{idx}. {question}")
             for opt_num, opt_label in enumerate(options, start=1):
-                print(f"  {opt_num}. {opt_label}")
-            answers[criterion] = self._input_int_range("Select (1-5): ", 1, 5)
+                print(f"[{opt_num}] {opt_label}")
+            answers[criterion] = self._input_int_range("\nSelect: ", 1, 5)
         return answers
 # 가장 중요한 3개 항목 순서대로 선택해서 리스트로 반환
     def _input_priorities(self) -> list[str]:
-        print("\n----- Top 3 Matching Priorities -----")
+        title("Top 3 Priorities")
         for idx, criterion in enumerate(CRITERIA, start=1):
-            print(f"  {idx}. {CRITERIA_LABELS[criterion]}")
+            print(f"[{idx}] {CRITERIA_LABELS[criterion]}")
 
         priorities: list[str] = []
         while len(priorities) < 3:
             choice = self._input_int_range(
-                f"Priority {len(priorities) + 1} (1-5): ", 1, 5
+                f"\nPriority {len(priorities) + 1}\nSelect: ", 1, 5
             )
             selected = CRITERIA[choice - 1]
             if selected in priorities:
@@ -202,18 +203,15 @@ class UserManager:
 # 회원가입 (중복 학번 검사 + 필수 프로필 생성 후 users.json 저장)
     
     def signup(self) -> dict | None:
-        """Register a new user with mandatory profile creation."""
-        print("\n" + "=" * 40)
-        print("           KU ROOMIE - SIGN UP")
-        print("=" * 40)
-
+        title("Sign Up")
         users = self.load_users()
 
         while True:
             student_id = self._input_student_id()
             if self.find_user(student_id, users) is not None:
                 print("This Student ID is already registered.")
-                retry = input("Try another ID? (y/n): ").strip().lower()
+                print("Try another ID?")
+                retry = select("[y] Yes", "[n] No")
                 if retry != "y":
                     print("Sign up cancelled.")
                     return None
@@ -252,10 +250,7 @@ class UserManager:
 
 # 로그인 (성공 시 해당 user 딕셔너리 반환, 취소 시 None 반환)
     def login(self) -> dict | None:
-        """Authenticate a user and return the user dict, or None if cancelled."""
-        print("\n" + "=" * 40)
-        print("            KU ROOMIE - LOGIN")
-        print("=" * 40)
+        title("Login")
 
         users = self.load_users()
         if not users:
@@ -279,10 +274,7 @@ class UserManager:
 
 # 내 프로필 보기 (비밀번호 제외, 생활습관 점수 출력)
     def view_profile(self, user: dict) -> None:
-        """Display the current user's profile information."""
-        print("\n" + "=" * 40)
-        print("            MY PROFILE")
-        print("=" * 40)
+        title("My Profile")
         print(f"Student ID   : {user['student_id']}")
         print(f"Name         : {user['name']}")
         print(f"Gender       : {user['gender']}")
@@ -339,6 +331,7 @@ class UserManager:
                 target["priority_top3"] = self._input_priorities()
             else:
                 print("Invalid input. Please try again.")
+                continue
 
             self.save_users(users)
             user.update(target)
@@ -348,10 +341,7 @@ class UserManager:
 
 # 회원 탈퇴 ('DELETE' 입력 + 비밀번호 확인 후 users.json에서 삭제)
     def delete_profile(self, user: dict) -> bool:
-        """Delete the current user's account after confirmation. Returns True if deleted."""
-        print("\n" + "=" * 40)
-        print("          DELETE PROFILE")
-        print("=" * 40)
+        title("Delete Profile")
         print("Warning: This action will permanently delete your account.")
 
         confirm = input("Type 'DELETE' to confirm (or anything else to cancel): ").strip()
@@ -385,6 +375,8 @@ class UserManager:
                     return None
             elif choice == "x":
                 return user
+            else:
+                print("Invalid input. Please try again.")
 
 
 _manager = UserManager()
