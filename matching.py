@@ -67,7 +67,7 @@ class RoommateMatcher:
     # Display the current user's lifestyle.
     # 현재 사용자의 생활 습관을 출력한다.
     def show_lifestyle(self):
-        print("\n===== My Lifestyle =====")
+        title("My Lifestyle")
         print("Name:", self.current_user["name"])
 
         for criterion in CRITERIA:
@@ -222,7 +222,7 @@ class RoommateMatcher:
     def recommend(self, top_n=5, filters=None):
         results = self.rank_candidates(filters)
 
-        print("\n===== Recommended Roommates =====")
+        title("Recommended Roommates")
         print(f"Matching candidates: {len(results)}")
 
         if not results:
@@ -254,9 +254,11 @@ class RoommateMatcher:
             if choice == "x":
                 return
 
-            candidate = displayed[int(choice) - 1][0]
-            self.show_details(candidate)
-
+            if choice.isdigit() and 1 <= int(choice) <= len(displayed):
+                self.show_details(displayed[int(choice) - 1][0])
+            else:
+                print("Invalid input. Please try again.")
+                
     # Get a valid integer within a specified range.
     # 지정된 범위 내의 올바른 정수를 입력받는다.
     def get_valid_input(self, prompt, minimum, maximum):
@@ -283,10 +285,9 @@ class RoommateMatcher:
             print(f"\nQ{i}. {question}\n")
 
             for j, option in enumerate(options, start=1):
-                print(f"{j}. {option}")
-
-            answer = self.get_valid_input("Your answer: ", 1, 5)
-
+                print(f"[{j}] {option}")
+            answer = self.get_valid_input("\nSelect: ", 1, 5)
+            
             # Update the current user's lifestyle score.
             # 현재 사용자의 생활 습관 점수를 수정한다.
             self.current_user[criterion] = answer
@@ -296,20 +297,19 @@ class RoommateMatcher:
     # Allow the user to select three different priorities.
     # 사용자가 서로 다른 세 가지 우선순위를 선택하도록 한다.
     def set_priorities(self):
-        print("\n===== Matching Priorities =====")
+        title("Matching Priorities")
         print("Select your three most important criteria.")
 
         priorities = []
 
         for i, criterion in enumerate(CRITERIA, start=1):
-            print(f"{i}. {LABELS[criterion]}")
+            print(f"[{i}] {LABELS[criterion]}")
 
         while len(priorities) < 3:
 
             choice = self.get_valid_input(
-                f"Priority {len(priorities) + 1}: ", 1, 5
+                f"\nPriority {len(priorities) + 1}\nSelect: ", 1, 5
             )
-
             selected = CRITERIA[choice - 1]
 
             # Prevent duplicate priority selections.
@@ -330,7 +330,7 @@ class RoommateMatcher:
     # Collect optional search filters from the user.
     # 사용자에게 선택적인 검색 조건을 입력받는다.
     def set_filters(self):
-        print("\n===== Search Filters =====")
+        title("Search Filters")
         print("Press Enter to skip any filter.\n")
 
         filters = {}
@@ -380,7 +380,7 @@ class RoommateMatcher:
         # Display detailed compatibility information.
     # 후보자의 상세 정보와 항목별 적합도를 출력한다.
     def show_details(self, candidate):
-        print("\n===== Roommate Details =====")
+        title("Roommate Details")
 
         print(f"Name: {candidate['name']}")
         print(f"Age: {candidate['age']}")
@@ -389,8 +389,8 @@ class RoommateMatcher:
         print(f"Languages: {', '.join(candidate['languages'])}")
         print(f"Allergy: {candidate['allergy']}")
 
-        print("\n===== Compatibility Analysis =====")
-
+        title("Compatibility Analysis")
+        
         my_score = self.calculate_score(
             self.current_user, candidate
         )
@@ -430,7 +430,7 @@ class RoommateMatcher:
             & set(candidate["languages"])
         )
 
-        print("\n===== Matching Summary =====")
+        title("Matching Summary")
 
         print("Common Languages:",
               ", ".join(sorted(common_languages)) or "None")
@@ -441,7 +441,8 @@ class RoommateMatcher:
         print("Potential Conflicts:",
               ", ".join(conflicts) or "None")
 
-        answer = input("\nSend a roommate request? (y/n): ").strip().lower()
+        print("\nSend a roommate request?")
+        answer = select("[y] Yes", "[n] No")
         if answer == "y":
             community.send_request(self.current_user, candidate)
     
@@ -464,9 +465,8 @@ class RoommateMatcher:
 
             elif choice == "4":
                 top_n = self.get_valid_input(
-                    "Number of recommendations (1-10): ",
-                    1, 10
-                )
+                    "\nNumber of recommendations (1-10)\nSelect: ", 1, 10
+                )                )
 
                 self.recommend(top_n)
 
