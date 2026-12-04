@@ -211,5 +211,8 @@ def notification(id):
 
 def received_request(id):
   pending = list_requests(id)
+  if not pending:
+    print("\nNo pending roomate requests.")
+    return
   respond_requests(id, pending)
   return
