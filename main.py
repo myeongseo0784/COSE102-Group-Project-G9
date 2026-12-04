@@ -68,17 +68,13 @@ def run_session(user):
     else:
       print("Invalid input. Please try again.")
 
-def main():
-  title("Welcome to KU Roomie")
-  dorm_info.ask_consent()
+title("Welcome to KU Roomie")
+dorm_info.ask_consent()
   
-  while True:
-    user = start()
-    if user is None:
-      break
-    if not run_session(user):
-      break
-  print("Closed KU Roomie.")
-
-if __name__ == "__main__":
-  main()
+while True:
+  user = start()
+  if user is None:
+    break
+  if not run_session(user):
+    break
+print("Closed KU Roomie.")
