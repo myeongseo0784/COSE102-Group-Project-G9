@@ -466,7 +466,7 @@ class RoommateMatcher:
             elif choice == "4":
                 top_n = self.get_valid_input(
                     "\nNumber of recommendations (1-10)\nSelect: ", 1, 10
-                )                )
+                )
 
                 self.recommend(top_n)
 
