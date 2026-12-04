@@ -58,7 +58,7 @@ def run_session(user):
     choice = input()
 
     if choice == "1":
-      matching.roomate_matching(user)
+      matching.roommate_matching(user)
     elif choice == "2":
       community.received_request(uid)
     elif choice == "3":
