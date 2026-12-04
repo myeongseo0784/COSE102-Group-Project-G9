@@ -1,3 +1,4 @@
+from ui import title, select
 import community
 import user_management
 
@@ -247,17 +248,13 @@ class RoommateMatcher:
         # Allow the user to inspect a candidate by rank.
         # 순위를 입력하여 후보자의 상세 정보를 확인한다.
         while True:
-            print("\nEnter a rank to view details.")
-            print("0. Back to Matching Menu")
+            print("Enter a rank to view details.")
+            choice = select("[x] Back")
 
-            choice = self.get_valid_input(
-                "Select: ", 0, len(displayed)
-            )
-
-            if choice == 0:
+            if choice == "x":
                 return
 
-            candidate = displayed[choice - 1][0]
+            candidate = displayed[int(choice) - 1][0]
             self.show_details(candidate)
 
     # Get a valid integer within a specified range.
@@ -278,12 +275,12 @@ class RoommateMatcher:
     # Collect and update the user's lifestyle preferences.
     # 사용자의 생활 습관을 입력받고 수정한다.
     def questionnaire(self):
-        print("\n===== Lifestyle Questionnaire =====")
+        title("Lifestyle Questionnaire")
 
         for i, criterion in enumerate(CRITERIA, start=1):
             question, options = QUESTIONS[criterion]
 
-            print(f"\nQ{i}. {question}")
+            print(f"\nQ{i}. {question}\n")
 
             for j, option in enumerate(options, start=1):
                 print(f"{j}. {option}")
@@ -453,32 +450,19 @@ class RoommateMatcher:
     def menu(self):
 
         while True:
-            print("\n" + "=" * 40)
-            print("      KU ROOMIE - ROOMMATE MATCHING")
-            print("=" * 40)
+            title("Roommate Matching")
+            choice = select("[1] View My Lifestyle", "[2] Lifestyle Questionnaire", "[3] Set Matching Priorities", "[4] Recommend Roommates", "[5] View Full Ranking", "[6] Search with Filters", "[x] Back")
 
-            print("1. View My Lifestyle")
-            print("2. Lifestyle Questionnaire")
-            print("3. Set Matching Priorities")
-            print("4. Recommend Roommates")
-            print("5. View Full Ranking")
-            print("6. Search with Filters")
-            print("0. Back to Main Menu")
-
-            choice = self.get_valid_input(
-                "\nSelect an option: ", 0, 6
-            )
-
-            if choice == 1:
+            if choice == "1":
                 self.show_lifestyle()
 
-            elif choice == 2:
+            elif choice == "2":
                 self.questionnaire()
 
-            elif choice == 3:
+            elif choice == "3":
                 self.set_priorities()
 
-            elif choice == 4:
+            elif choice == "4":
                 top_n = self.get_valid_input(
                     "Number of recommendations (1-10): ",
                     1, 10
@@ -486,16 +470,19 @@ class RoommateMatcher:
 
                 self.recommend(top_n)
 
-            elif choice == 5:
+            elif choice == "5":
                 self.recommend(None)
 
-            elif choice == 6:
+            elif choice == "6":
                 filters = self.set_filters()
                 self.recommend(None, filters)
 
-            elif choice == 0:
+            elif choice == "x":
                 print("Returning to main menu...")
                 return
+                
+            else:
+                print("Invalid input. Please try again.")
 # Entry point for the roommate matching module.
 # 다른 모듈에서 룸메이트 매칭 기능을 호출하는 진입 함수.
 def matching_menu(current_user, users):
