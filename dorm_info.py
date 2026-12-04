@@ -29,7 +29,7 @@ def show_rules():
     for name, content in data.items():
             print(f"\n========== {name.upper()} Rules ==========")
 
-            for category, details in rules.items():
+            for category, details in content.items():
                 print(f"\n[{category.upper()}]")
 
                 if isinstance(details, dict):
@@ -49,7 +49,7 @@ def search(keyword):
         
     found = 0
     for name, content in data.items():
-        text = json.dumps(content, ensure_ascii=False)
+        text = json.dumps(content, ensure_ascii=False, indent=4)
         if keyword in text.lower():
             print(f"\nFound in: {name}")           
             for line in text.splitlines():
