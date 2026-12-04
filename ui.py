@@ -1,9 +1,7 @@
 WIDTH = 60
 
 def title(text):
-    print(f"\n{'='*WIDTH}")
-    print(text.center(WIDTH))
-    print(f"{'='*WIDTH}\n")
+    print(f"\n{'='*20} {text} {'='*20}\n")
 
 def select(*options):
     if options:
