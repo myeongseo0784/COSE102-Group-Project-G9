@@ -7,6 +7,7 @@ Contects the four modules:
   dorm_info.py        (Dang Hong)   dorm information / rules / search
 """
 
+from ui import title, select
 import community
 import matching
 import user_management
@@ -14,12 +15,12 @@ import dorm_info
 
 def header(user):
   uid = user["student_id"]
-  print(f"KU Roomie | {user['name']} {uid} | New Requests {community.count_pending(uid)}\n")
+  print(f"KU Roomie | {user['name']} {uid} | New Requests {community.count_pending(uid)}")
 
 def start():
   while True:
-    choice = input("\n[1] login\t[2] sign up\t[x] exit\n")
-
+    choice = select("[1] Login", "[2] Sign Up", "[x] Exit")
+    
     if choice == "1":
       user = user_management.login()
       if user is not None:
@@ -42,17 +43,9 @@ def run_session(user):
   community.notification(uid)
 
   while True:
-    print(f"{'='*60}")
+    title("KU Roomie")
     header(user)
-    print("""[1] Roommate Matching
-[2] Received Requests
-[3] Notice Board
-[4] Dorm Information
-[5] My Profile
-[6] Logout
-[x] exit""")
-    choice = input()
-
+    choice = select("[1] Roommate Matching", "[2] Received Requests", "[3] Notice Board", "[4] Dorm Information", "[5] My Profile", "[6] Logout", "[x] Exit")
     if choice == "1":
       matching.roommate_matching(user)
     elif choice == "2":
@@ -76,7 +69,7 @@ def run_session(user):
       print("Invalid input. Please try again.")
 
 def main():
-  print(f"{'='*20} Welcome to KU Roomie {'='*20}")
+  title("Welcome to KU Roomie")
   dorm_info.ask_consent()
   
   while True:
