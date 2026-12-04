@@ -78,6 +78,7 @@ def run_session(user):
       print("Invalid input. Please try again.")
 
 def main():
+  dorm_info.ask_consent()
   while True:
     user = start()
     if user is None:
