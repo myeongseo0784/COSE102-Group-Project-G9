@@ -1,3 +1,120 @@
+"""
+Community and Communication Module
+- Notice board
+- Matching status
+- Roommate request
+- Notifications (accept/ reject)
+"""
+
+import json
+from datetime import datetime
+from pathlib import Path
+
+DATA = Path(__file__).parent / "data"
+POSTS = DATA / "posts.json"
+REQUESTS = DATA / "requests.json"
+USERS = DATA / "users.json"
+
+def _load_data(path):
+  try:
+    with open(path, "r", encoding="utf-8") as f:
+      return json.load(f)
+  except FileNotFoundError:
+    return []
+
+def _save_data(path, data):
+  with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=4)
+
+def _get_time():
+  return str(datetime.now())[:16]
+
+def _get_user(uid):
+  for s in _load_data(USERS):
+    if uid == s["student_id"]:
+      return s
+
+# 1. Notice board
+PAGE = 5
+
+def _show_posts(posts, page, total):
+  print(f"{'='*20} Notice Board ({page}/{total}) {'='*20}")
+  for i in range(0, PAGE):
+    if ((page-1)*PAGE+i)<len(posts):
+      p = posts[(page-1)*PAGE+i]
+      print(f"\n[{p['post_id']}] {p['date']}  |  {p['category']}")
+      print(f"    {p['title']}")
+      print(f"    {p['url']}")
+
+def notice_board():
+  posts = _load_data(POSTS)
+  posts.sort(key=lambda p: p["date"], reverse=True)
+  if not posts:
+    return
+
+  page = 1
+  while True:
+    print("\n")
+    total = (len(posts) + PAGE - 1) // PAGE
+    _show_posts(posts, page, total)
+    while True:
+      choice = input("\n[n] next\t[p] previous\t[x] exit\n")
+      if choice == "n":
+        if page < total:
+          page += 1
+          break
+        else:
+          print("This is the last page.")
+      elif choice == "p":
+        if page > 1:
+          page -= 1
+          break
+        else:
+          print("This is the first page")
+      elif choice == "x":
+        return
+      else:
+        print("Invalid input. Please try again.")
+# 2. Matching status
+
+def get_status(uid):
+  for r in _load_data(REQUESTS):
+    if r["status"] == "accepted" and uid in (r["from"], r["to"]):
+      return "matched"
+  return "available"
+
+def count_pending(uid):
+  count = 0
+  for r in _load_data(REQUESTS):
+    if r["status"] == "pending" and uid == r["to"]:
+      count += 1
+  return count
+
+# 3. Roomate request
+
+def send_request(user, target):
+  my_id = user["student_id"]
+  tar_id = target["student_id"]
+
+  if get_status(my_id) == "matched":
+    print("You are already matched.")
+    return
+  if get_status(tar_id) == "matched":
+    print(f"{target['name']} is already matched.")
+    return
+
+  requests = _load_data(REQUESTS)
+
+  for r in requests:
+    if r["status"] == "pending" and my_id in (r["from"], r["to"]) and tar_id in (r["from"], r["to"]):
+      print(f"A pending request with {target['name']} already exists.")
+      return
+
+  req_id = max([r["request_id"] for r in requests], default=0) + 1
+  requests.append({"request_id": req_id, "from": my_id, "to": tar_id, "status": "pending", "when": _get_time()})
+  _save_data(REQUESTS, requests)
+  print(f"Request sent to {target['name']}.")
+
 # 4. Notifications (accept/ reject)
 
 def list_requests(uid):
