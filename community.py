@@ -228,7 +228,7 @@ def notification(uid):
 def received_request(uid):
   pending = list_requests(uid)
   if not pending:
-    print("\nNo pending roomate requests.")
+    print("No pending requests.")
     return
   respond_requests(uid, pending)
   return
