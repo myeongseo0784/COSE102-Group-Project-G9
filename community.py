@@ -7,6 +7,8 @@ def list_requests(uid):
   print(f"\n{'='*20} Received Request {'='*20}")
   for i, r in enumerate(pending, 1):
     sender = _get_user(r["from"])
+      if sender is None:
+        continue
     print(f"\n[{i}] Request from {sender['name']}")
     for k, v in sender.items():
       if k in ("student_id", "password", "name"):
@@ -61,7 +63,10 @@ def accept_request(r):
     elif other["status"] == "pending" and (other["from"] in pair or other["to"] in pair):
       other["status"] = "cancelled"
   _save_data(REQUESTS, requests)
-  print(f"\nRequest from {_get_user(r['from'])['name']} accepted.")
+  sender = _get_user(r['from'])
+  if sender is None:
+    return
+  print(f"\nRequest from {sender['name']} accepted.")
 
 def reject_request(r):
   requests = _load_data(REQUESTS)
@@ -69,7 +74,10 @@ def reject_request(r):
     if other["request_id"] == r["request_id"]:
       other["status"] = "rejected"
   _save_data(REQUESTS, requests)
-  print(f"\nRequest from {_get_user(r['from'])['name']} rejected.")
+  sender = _get_user(r['from'])
+  if sender is None:
+    return
+  print(f"\nRequest from {sender['name']} rejected.")
 
 def cancel_requests(uid):
   requests = _load_data(REQUESTS)
