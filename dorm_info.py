@@ -8,15 +8,20 @@ Original file is located at
 """
 
 import json
+from pathlib import Path
 
-file_names = ["dorm.json", "guildlines.json", "kitchen.json", "wash.json"]
-
+DATA = Path(__file__).parent / "data"
+FILE_NAMES = ["dorm.json", "guildlines.json", "kitchen.json", "wash.json"]
 data = {}
-for name in file_names:
-    with open(name, encoding="utf-8") as f:
-        data[name] = json.load(f)
+cookies = {}
 
-print("Read:", list(data.keys()))
+def load_info():
+    for name in FILE_NAMES:
+        try:
+            with open(DATA / name, encoding="utf-8") as f:
+                data[name] = json.load(f)
+        except FileNotFoundError:
+            print(f"Info file not found: {name}")
 
 def show_rules():
     for name in data:
@@ -24,6 +29,11 @@ def show_rules():
             print(json.dumps(data[name], indent=2, ensure_ascii=False))
 
 def search(keyword):
+    keyword = keyword.strip()
+    if not keyword:
+        print("Please type a keyword.")
+        return
+        
     found = 0
     for name in data:
         text = json.dumps(data[name], indent=2, ensure_ascii=False)
@@ -35,8 +45,6 @@ def search(keyword):
         print("Cannot find:", keyword)
     cookie("last_search", keyword)
 
-cookies = {}
-
 def cookie(key=None, value=None):
     if key is None:
         print(cookies)
@@ -45,11 +53,20 @@ def cookie(key=None, value=None):
     else:
         cookies[key] = value
 
-show_rules()
-
-search("laundry")
-
-cookie("dorm", "CJ-I House")
-print(cookie("dorm"))
-print(cookie("last_search"))
-cookie()
+def dorm_menu():
+    if not data:
+        load_info()
+    while True:
+        print("\n--- Dorm Information ---")
+        print("[1] Dorm rules")
+        print("[2] Search (laundry, kitchen, ...)")
+        print("[x] Exit")
+        choice = input()
+        if choice == "1":
+            show_rules()
+        elif choice == "2":
+            search(input("Keyword: "))
+        elif choice == "x":
+            return
+        else:
+            print("Invalid input. Please try again.")
