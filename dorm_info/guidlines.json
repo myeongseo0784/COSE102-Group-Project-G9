@@ -1,15 +1,15 @@
 
 {
-    "dormitory_name": "Korea University Anam Dormitory",
+    "dormitory_name": "Korea University Anam dormitory",
 
     "guidelines": {
 
         "immediate_eviction": {
-            "title": "Immediate Eviction",
+            "title": "Immediate eviction",
             "description": "Violations that result in immediate eviction and permanent or restricted readmission.",
             "violations": [
                 {
-                    "category": "Fire and Cooking Hazards",
+                    "category": "Fire and cooking hazards",
                     "items": [
                         "Using gas burners or portable gas stoves",
                         "Using electric, oil or gas heaters",
@@ -19,7 +19,7 @@
                     ]
                 },
                 {
-                    "category": "Violence and Misconduct",
+                    "category": "Violence and misconduct",
                     "items": [
                         "Theft",
                         "Property damage",
@@ -32,20 +32,20 @@
                     ]
                 },
                 {
-                    "category": "Drugs and Illegal Activities",
+                    "category": "Drugs and Illegal activities",
                     "items": [
                         "Possessing or using illegal drugs"
                     ]
                 },
                 {
-                    "category": "Unauthorized Access",
+                    "category": "Unauthorized access",
                     "items": [
                         "Lending or transferring an access card to another person",
                         "Allowing unauthorized or opposite-sex visitors to enter or stay in the dormitory"
                     ]
                 },
                 {
-                    "category": "Internet Misuse",
+                    "category": "Internet misuse",
                     "items": [
                         "Hacking",
                         "IP theft",
@@ -59,7 +59,7 @@
         },
 
         "eviction_violations": {
-            "title": "Violations Resulting in Eviction",
+            "title": "Violations resulting in eviction",
             "readmission": "May re-apply after one year.",
             "violations": [
                 "Smoking inside rooms, bathrooms, showers or hallways",
@@ -72,7 +72,7 @@
         },
 
         "demerit_points": {
-            "title": "Demerit Point System",
+            "title": "Demerit point system",
             "description": "Residents receive penalty points for violations of dormitory regulations.",
             "violations": [
                 {
@@ -133,7 +133,7 @@
         },
 
         "punishment_system": {
-            "title": "Disciplinary Actions",
+            "title": "Disciplinary actions",
             "rules": [
                 {
                     "demerit_points": 7,
@@ -154,7 +154,7 @@
         },
 
         "access_card": {
-            "title": "Access Card Regulations",
+            "title": "Access card regulations",
             "rules": [
                 "Residents must use only their own access cards.",
                 "Lending an access card to another person is prohibited.",
@@ -165,7 +165,7 @@
         },
 
         "visitors": {
-            "title": "Visitor Regulations",
+            "title": "Visitor regulations",
             "rules": [
                 "Unauthorized visitors are not allowed in private rooms or common areas.",
                 "Visitors must receive permission before entering the dormitory.",
@@ -176,7 +176,7 @@
         },
 
         "room_and_roommates": {
-            "title": "Room and Roommate Regulations",
+            "title": "Room and roommate regulations",
             "rules": [
                 "Residents cannot exchange rooms or beds through mutual agreement.",
                 "Room changes are permitted only once per residence period.",
@@ -188,7 +188,7 @@
         },
 
         "room_inspections": {
-            "title": "Room Inspection Regulations",
+            "title": "Room inspection regulations",
             "rules": [
                 "Dormitory staff may conduct room inspections whenever necessary.",
                 "Residents must cooperate with room inspections.",
@@ -202,7 +202,7 @@
         },
 
         "cleanliness_and_health": {
-            "title": "Cleanliness and Health Regulations",
+            "title": "Cleanliness and health regulations",
             "rules": [
                 "Residents are responsible for cleaning their own rooms.",
                 "Residents are responsible for all medical expenses incurred during illness, including ambulance costs.",
@@ -214,7 +214,7 @@
         },
 
         "noise_and_shared_spaces": {
-            "title": "Noise and Shared Space Regulations",
+            "title": "Noise and shared space regulations",
             "quiet_hours": {
                 "start": "23:00",
                 "end": "07:00",
@@ -233,7 +233,7 @@
         },
 
         "safety_drills": {
-            "title": "Safety and Emergency Drills",
+            "title": "Safety and emergency drills",
             "rules": [
                 "Residents must participate in all announced disaster prevention drills.",
                 "Residents must participate in all announced fire and evacuation drills.",
@@ -242,7 +242,7 @@
         },
 
         "overnight_leave": {
-            "title": "Overnight Leave",
+            "title": "Overnight leave",
             "rules": [
                 "Residents may stay outside the dormitory overnight without a specified limit.",
                 "No rental fee refund is provided for nights spent outside the dormitory."
@@ -250,7 +250,7 @@
         },
 
         "move_in_and_residence": {
-            "title": "Move-in and Residence Requirements",
+            "title": "Move-in and residence requirements",
             "residence_period": "Generally one academic year, following the academic calendar.",
             "required_documents": [
                 "Tuberculosis test certificate",
@@ -265,7 +265,7 @@
         },
 
         "move_out": {
-            "title": "Move-out Regulations",
+            "title": "Move-out regulations",
             "rules": [
                 "Residents must check out by the designated end-of-term date.",
                 "Residents must remove all personal belongings before leaving.",
@@ -279,7 +279,7 @@
         },
 
         "rental_fee_and_refund": {
-            "title": "Rental Fees and Refund Policy",
+            "title": "Rental fees and refund policy",
             "payment": [
                 "Dormitory fees must be paid each semester.",
                 "Payments must be completed before the specified deadline.",
@@ -311,7 +311,7 @@
         },
 
         "other_eviction_conditions": {
-            "title": "Other Reasons for Eviction",
+            "title": "Other reasons for eviction",
             "conditions": [
                 "No longer being a regularly enrolled student, including taking a leave of absence.",
                 "Receiving disciplinary action from the university.",
@@ -323,7 +323,7 @@
         },
 
         "facility_access": {
-            "title": "Dormitory Facility Access",
+            "title": "Dormitory facility access",
             "rules": [
                 "Dormitory facilities are reserved for registered residents.",
                 "Non-residents may use facilities only with permission from the Director.",
@@ -332,7 +332,7 @@
         },
 
         "important_notes": {
-            "title": "Important Notes",
+            "title": "Important notes",
             "items": [
                 "Residents should carefully read and follow all dormitory regulations.",
                 "Certain violations may result in immediate eviction without the possibility of readmission.",
