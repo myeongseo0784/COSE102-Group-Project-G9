@@ -388,21 +388,21 @@ class UserManager:
             print("\n" + "=" * 40)
             print("     KU ROOMIE - PROFILE MANAGEMENT")
             print("=" * 40)
-            print("1. View My Profile")
-            print("2. Edit My Profile")
-            print("3. Delete My Account")
-            print("0. Back to Main Menu")
+            print("[1] View My Profile")
+            print("[2] Edit My Profile")
+            print("[3] Delete My Account")
+            print("[x] Back to Main Menu")
 
-            choice = self._input_int_range("\nSelect an option (0-3): ", 0, 3)
+            choice = input()
 
-            if choice == 1:
+            if choice == "1":
                 self.view_profile(user)
-            elif choice == 2:
+            elif choice == "2":
                 user = self.edit_profile(user)
-            elif choice == 3:
+            elif choice == "3":
                 if self.delete_profile(user):
                     return None
-            elif choice == 0:
+            elif choice == "x":
                 return user
 
 
