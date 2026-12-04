@@ -69,9 +69,9 @@ def cookie(key=None, value=None):
         print(cookies)
     elif value is None:
         return cookies.get(key)
-    elif consent.lower() == yes:
+    elif consent.lower() == "yes":
         cookies[key] = value
-        print("The collection of data is permitted."):
+        print("The collection of data is permitted.")
     else: 
         print("The collection of data is not permitted. Data cannot be collected.")
 
