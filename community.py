@@ -124,8 +124,8 @@ def list_requests(uid):
   print(f"\n{'='*20} Received Request {'='*20}")
   for i, r in enumerate(pending, 1):
     sender = _get_user(r["from"])
-      if sender is None:
-        continue
+    if sender is None:
+      continue
     print(f"\n[{i}] Request from {sender['name']}")
     for k, v in sender.items():
       if k in ("student_id", "password", "name"):
