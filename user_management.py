@@ -7,6 +7,7 @@ User Management Module (Suho)
 
 """
 
+from ui import title, select
 import json
 from pathlib import Path
 
@@ -311,45 +312,33 @@ class UserManager:
             return user
 
         while True:
-            print("\n" + "=" * 40)
-            print("           EDIT PROFILE")
-            print("=" * 40)
-            print("1. Password")
-            print("2. Name")
-            print("3. Gender")
-            print("4. Age")
-            print("5. Nationality")
-            print("6. Major")
-            print("7. Languages")
-            print("8. Allergy")
-            print("9. Lifestyle Questionnaire")
-            print("10. Top 3 Priorities")
-            print("0. Save & Back")
+            title("Edit Profile")
+            choice = select("[1] Password", "[2] Name", "[3] Gender", "[4] Age", "[5] Nationality", "[6] Major", "[7] Languages", "[8] Allergy", "[9] Lifestyle Questionnaire", "[10] Top 3 Priorities", "[x] Back")
 
-            choice = self._input_int_range("\nSelect field to edit (0-10): ", 0, 10)
-
-            if choice == 0:
+            if choice == "x":
                 break
-            elif choice == 1:
+            elif choice == "1":
                 target["password"] = self._input_password("New password (min 4 chars): ")
-            elif choice == 2:
+            elif choice == "2":
                 target["name"] = self._input_non_empty("New name: ")
-            elif choice == 3:
+            elif choice == "3":
                 target["gender"] = self._input_gender()
-            elif choice == 4:
+            elif choice == "4":
                 target["age"] = self._input_int_range("New age (17-100): ", 17, 100)
-            elif choice == 5:
+            elif choice == "5":
                 target["nationality"] = self._input_non_empty("New nationality: ")
-            elif choice == 6:
+            elif choice == "6":
                 target["major"] = self._input_non_empty("New major: ")
-            elif choice == 7:
+            elif choice == "7":
                 target["languages"] = self._input_languages()
-            elif choice == 8:
+            elif choice == "8":
                 target["allergy"] = self._input_allergy()
-            elif choice == 9:
+            elif choice == "9":
                 target.update(self._input_lifestyle())
-            elif choice == 10:
+            elif choice == "10":
                 target["priority_top3"] = self._input_priorities()
+            else:
+                print("Invalid input. Please try again.")
 
             self.save_users(users)
             user.update(target)
@@ -385,16 +374,8 @@ class UserManager:
     def profile_menu(self, user: dict) -> dict | None:
         """Profile management menu. Returns updated user dict, or None if deleted."""
         while True:
-            print("\n" + "=" * 40)
-            print("     KU ROOMIE - PROFILE MANAGEMENT")
-            print("=" * 40)
-            print("[1] View My Profile")
-            print("[2] Edit My Profile")
-            print("[3] Delete My Account")
-            print("[x] Back to Main Menu")
-
-            choice = input()
-
+            title("Profile Management")
+            choice = select("[1] View My Profile", "[2] Edit My Profile", "[3] Delete My Account", "[x] Back")
             if choice == "1":
                 self.view_profile(user)
             elif choice == "2":
