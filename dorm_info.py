@@ -26,26 +26,40 @@ def load_info():
             print(f"Info file not found: {name}")
 
 def show_rules():
-    for name in data:
-        if "guild" in name:
-            print(json.dumps(data[name], indent=2, ensure_ascii=False))
+    for name, content in data.items():
+            print(f"\n========== {name.upper()} Rules ==========")
+
+            for category, details in rules.items():
+                print(f"\n[{category.upper()}]")
+
+                if isinstance(details, dict):
+                    for key, value in details.items():
+                        print(f"- {key}: {value}")
+                elif isinstance(details, list):
+                    for item in details:
+                        print(f"- {item}")
+                else:
+                    print(f"- {details}")
 
 def search(keyword):
-    keyword = keyword.strip()
+    keyword = keyword.strip().lower() 
     if not keyword:
         print("Please type a keyword.")
         return
         
     found = 0
-    for name in data:
-        text = json.dumps(data[name], indent=2, ensure_ascii=False)
-        for line in text.splitlines():
-            if keyword.lower() in line.lower():
-                print(name, "->", line.strip())
-                found += 1
+    for name, content in data.items():
+        text = json.dumps(content, ensure_ascii=False)
+        if keyword in text.lower():
+            print(f"\nFound in: {name}")           
+            for line in text.splitlines():
+                if keyword.lower() in line.lower():
+                    print(name, "->", line.strip())
+                    found += 1
     if found == 0:
         print("Cannot find:", keyword)
-    cookie("last_search", keyword)
+    else:
+        print(f"\nTotal results: {found}")
 
 cookies = {}
 consent = input("Do you agree to allow us to collect data? (yes/no): ")
