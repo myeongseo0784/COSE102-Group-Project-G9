@@ -5,6 +5,7 @@ Community and Communication Module
 - Roommate request
 - Notifications (accept/ reject)
 """
+
 from ui import title, select
 import json
 from datetime import datetime
@@ -38,11 +39,11 @@ def _get_user(uid):
 PAGE = 5
 
 def _show_posts(posts, page, total):
-  print(f"{'='*20} Notice Board ({page}/{total}) {'='*20}")
+  title(f"Notice Board ({page}/{total})")
   for i in range(0, PAGE):
     if ((page-1)*PAGE+i)<len(posts):
       p = posts[(page-1)*PAGE+i]
-      print(f"\n[{p['post_id']}] {p['date']}  |  {p['category']}")
+      print(f"[{p['post_id']}] {p['date']}  |  {p['category']}")
       print(f"    {p['title']}")
       print(f"    {p['url']}")
 
@@ -54,11 +55,10 @@ def notice_board():
 
   page = 1
   while True:
-    print("\n")
     total = (len(posts) + PAGE - 1) // PAGE
     _show_posts(posts, page, total)
     while True:
-      choice = input("\n[n] next\t[p] previous\t[x] exit\n")
+      choice = select("[n] Next", "[p] Previous", "[x] Back")
       if choice == "n":
         if page < total:
           page += 1
@@ -121,12 +121,12 @@ def list_requests(uid):
   requests = _load_data(REQUESTS)
   pending = [r for r in requests if r["status"] == "pending" and r["to"] == uid]
 
-  print(f"\n{'='*20} Received Request {'='*20}")
+  title("Received Requests")
   for i, r in enumerate(pending, 1):
     sender = _get_user(r["from"])
     if sender is None:
       continue
-    print(f"\n[{i}] Request from {sender['name']}")
+    print(f"\n[{i}] Request from {sender['name']}\n")
     for k, v in sender.items():
       if k in ("student_id", "password", "name"):
         continue
@@ -141,9 +141,10 @@ def respond_requests(uid, pending):
       print("No pending requests.")
       return
 
-    mode = input("\n[a] accept mode\t[r] reject mode\t [x] exit\n")
+    mode = select("[a] Accept", "[r] Reject", "[x] Back")
     if mode == "a":
-      choice = input("\n[Enter the request number] accept [x] exit\n")
+      print("Enter the request number to accept.")
+      choice = select("[x] Back")
       if choice == "x":
         continue
       elif choice.isdigit() and 1 <= int(choice) <= len(pending):
@@ -153,7 +154,8 @@ def respond_requests(uid, pending):
         print("Invalid input. Please try again.")
 
     elif mode == "r":
-      choice = input("\n[Enter the request number] reject [a] reject all [x] exit\n")
+      print("Enter the request number to reject.")
+      choice = select("[a] Reject All", "[x] Back")
       if choice == "x":
         continue
       elif choice == "a":
@@ -213,7 +215,7 @@ def notification(uid):
     print(f"You have {n} new roommate requests.")
 
   while True:
-    choice = input("\n[>] check\t[x] ignore\n")
+    choice = select("[1] Check", "[x] Ignore")
     if choice == '>':
       pending = list_requests(uid)
       respond_requests(uid, pending)
