@@ -61,9 +61,12 @@ def search(keyword):
     else:
         print(f"\nTotal results: {found}")
 
-cookies = {}
-consent = input("Do you agree to allow us to collect data? (yes/no): ")
-    
+consent = "no"   # 묻기 전 기본값은 미동의
+
+def ask_consent():
+    global consent
+    consent = input("Do you agree to allow us to collect data? (yes/no): ").strip().lower()
+
 def cookie(key=None, value=None):
     if key is None:
         print(cookies)
