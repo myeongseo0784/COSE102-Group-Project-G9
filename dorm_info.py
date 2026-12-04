@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data"
-FILE_NAMES = ["dorm.json", "guildlines.json", "kitchen.json", "wash.json"]
+FILE_NAMES = ["dorm.json", "guidlines.json", "kitchen.json", "wash.json"]
 data = {}
 cookies = {}
 
