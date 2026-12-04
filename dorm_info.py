@@ -9,6 +9,7 @@ Evelyn
 6. Cookies
 """
 
+from ui import title, select
 import json
 from pathlib import Path
 
@@ -27,11 +28,11 @@ def load_info():
 
 def show_rules():
     for name, content in data.items():
-            print(f"\n========== {name.upper()} Rules ==========")
+            title(f"{Path(name).stem.upper()}")
 
             for category, details in content.items():
-                print(f"\n[{category.upper()}]")
-
+                print(f"\n[{category.upper()}]\n")
+                
                 if isinstance(details, dict):
                     for key, value in details.items():
                         print(f"- {key}: {value}")
@@ -82,11 +83,8 @@ def dorm_menu():
     if not data:
         load_info()
     while True:
-        print("\n--- Dorm Information ---")
-        print("[1] Dorm rules")
-        print("[2] Search (laundry, kitchen, ...)")
-        print("[x] Exit")
-        choice = input()
+        title("Dorm Information")
+        choice = select("[1] Dorm Rules", "[2] Search", "[x] Back")
         if choice == "1":
             show_rules()
         elif choice == "2":
