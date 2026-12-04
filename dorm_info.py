@@ -28,19 +28,21 @@ def load_info():
 
 def show_rules():
     for name, content in data.items():
-            title(f"{Path(name).stem.upper()}")
-
-            for category, details in content.items():
-                print(f"\n[{category.upper()}]\n")
-                
-                if isinstance(details, dict):
-                    for key, value in details.items():
-                        print(f"- {key}: {value}")
-                elif isinstance(details, list):
-                    for item in details:
-                        print(f"- {item}")
-                else:
-                    print(f"- {details}")
+        title(f"{Path(name).stem.upper()}")
+        if not isinstance(content, dict):
+            content = {"info": content}
+    
+        for category, details in content.items():
+            print(f"\n[{category.upper()}]\n")
+            
+            if isinstance(details, dict):
+                for key, value in details.items():
+                    print(f"- {key}: {value}")
+            elif isinstance(details, list):
+                for item in details:
+                    print(f"- {item}")
+            else:
+                print(f"- {details}")
 
 def search(keyword):
     keyword = keyword.strip().lower() 
@@ -66,7 +68,13 @@ consent = "no"   # 묻기 전 기본값은 미동의
 
 def ask_consent():
     global consent
-    consent = input("Do you agree to allow us to collect data? (yes/no): ").strip().lower()
+    print("Do you agree to allow us to collect data?")
+    while True:
+        choice = select("[y] Yes", "[n] No")
+        if choice in ("y", "n"):
+            consent = "yes" if choice == "y" else "no"
+            return
+        print("Invalid input. Please try again.")
 
 def cookie(key=None, value=None):
     if key is None:
