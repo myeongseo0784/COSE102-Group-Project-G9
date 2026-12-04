@@ -71,6 +71,13 @@ def reject_request(r):
   _save_data(REQUESTS, requests)
   print(f"\nRequest from {_get_user(r['from'])['name']} rejected.")
 
+def cancel_requests(uid):
+  requests = _load_data(REQUESTS)
+  for r in requests:
+    if r["status"] in ("pending", "accepted") and uid in (r["from"], r["to"]):
+      r["status"] = "cancelled"
+  _save_data(REQUESTS, requests)
+
 def notification(uid):
   n = count_pending(uid)
   if n == 0:
