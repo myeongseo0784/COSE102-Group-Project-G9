@@ -17,8 +17,6 @@ def header(user):
   print(f"KU Roomie | {user['name']} {uid} | New Requests {community.count_pending(uid)}\n")
 
 def start():
-  print(f"{'='*20} Welcome to KU Roomie {'='*20}")
-
   while True:
     choice = input("\n[1] login\t[2] sign up\t[x] exit\n")
 
@@ -78,7 +76,9 @@ def run_session(user):
       print("Invalid input. Please try again.")
 
 def main():
+  print(f"{'='*20} Welcome to KU Roomie {'='*20}")
   dorm_info.ask_consent()
+  
   while True:
     user = start()
     if user is None:
