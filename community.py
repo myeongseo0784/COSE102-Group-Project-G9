@@ -208,3 +208,8 @@ def notification(id):
       return
     else:
       print("Invalid input. Please try again.")
+
+def received_request(id):
+  pending = list_requests(id)
+  respond_requests(id, pending)
+  return
