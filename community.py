@@ -215,7 +215,7 @@ def notification(uid):
     print(f"You have {n} new roommate requests.")
 
   while True:
-    choice = select("[1] Check", "[x] Ignore")
+    choice = select("[>] Check", "[x] Ignore")
     if choice == '>':
       pending = list_requests(uid)
       respond_requests(uid, pending)
