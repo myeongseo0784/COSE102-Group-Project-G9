@@ -501,3 +501,6 @@ def roommate_matching(user):
             u.update(user)
             break
     user_management.save_users(users)
+
+def compatibility(user_a, user_b):
+    return RoommateMatcher(user_a, []).mutual_score(user_b)
