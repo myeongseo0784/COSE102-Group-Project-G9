@@ -1,3 +1,6 @@
+import community
+import user_management
+
 # Lifestyle criteria for roommate matching.
 # 룸메이트 매칭에 사용할 생활 습관 항목.
 CRITERIA = [
@@ -183,7 +186,10 @@ class RoommateMatcher:
                     continue
 
             candidates.append(user)
-
+        
+        candidates = [c for c in candidates
+                      if community.get_status(c["student_id"]) == "available"]
+        
         return candidates
 
     # Rank filtered candidates by compatibility.
@@ -437,6 +443,10 @@ class RoommateMatcher:
 
         print("Potential Conflicts:",
               ", ".join(conflicts) or "None")
+
+        answer = input("\nSend a roommate request? (y/n): ").strip().lower()
+        if answer == "y":
+            community.send_request(self.current_user, candidate)
     
     # Main menu for the roommate matching module.
     # 룸메이트 매칭 모듈의 메인 메뉴.
@@ -491,3 +501,16 @@ class RoommateMatcher:
 def matching_menu(current_user, users):
     matcher = RoommateMatcher(current_user, users)
     matcher.menu()
+
+def roommate_matching(user):
+    if community.get_status(user["student_id"]) == "matched":
+        print("\nYou are already matched. Matching is closed for you.")
+        return
+    users = user_management.load_users()
+    RoommateMatcher(user, users).menu()
+    users = user_management.load_users()      
+    for u in users:
+        if u["student_id"] == user["student_id"]:
+            u.update(user)
+            break
+    user_management.save_users(users)
