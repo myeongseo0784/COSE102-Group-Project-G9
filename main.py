@@ -26,9 +26,7 @@ def start():
       user = user_management.login()
       if user is not None:
         return user
-      else:
-        print("Wrong ID or Password. Please try again.")
-
+  
     elif choice == "2":
       user = user_management.signup()
       if user is not None:
