@@ -1,0 +1,150 @@
+
+{
+    "title": "Frontier Hall Kitchen and Refrigerator Guidelines",
+
+    "eating_rules": {
+        "title": "Food and Eating Rules",
+        "rules": [
+            "Cooking is not permitted inside Frontier Hall.",
+            "Convenience store food and takeout food are allowed.",
+            "Cup noodles (soup-based or stir-fried) and stews are prohibited.",
+            "Eating is permitted only inside private rooms.",
+            "Eating in the lobby is prohibited, except for snacks such as cookies and beverages.",
+            "Ask your roommate for permission before eating in the room.",
+            "Clean up after eating and ventilate the room thoroughly.",
+            "Plain beverages should be flushed down the toilet.",
+            "Seal general food waste tightly in a bag before putting it in the hallway trash bin."
+        ],
+        "penalties": [
+            {
+                "points": 3,
+                "violations": [
+                    "Bringing in or consuming cup noodles or soupy foods.",
+                    "Eating in the lobby."
+                ]
+            },
+            {
+                "points": 5,
+                "violations": [
+                    "Roommate complaints about food odors or pests.",
+                    "Disposing of unsealed food waste without authorization."
+                ]
+            }
+        ]
+    },
+
+    "refrigerator_rules": {
+        "title": "Communal Refrigerator Rules",
+        "storage_requirements": [
+            "All food must be stored in proper storage containers.",
+            "PET bottles, glass bottles, jam jars and milk cartons that do not fit inside containers are exceptions.",
+            "Container lids must be securely closed.",
+            "Every container must be labeled with the room number, resident's name and storage start date.",
+            "Place labels on the side of containers so they are visible when the refrigerator door opens.",
+            "Use strong adhesive tape to secure labels. Do not use sticky notes or weak adhesive labels.",
+            "Unlabeled containers will be discarded regardless of their contents.",
+            "Return empty containers to your dorm room.",
+            "Unattended containers will be discarded.",
+            "Items stored for more than seven days will be discarded.",
+            "Update the storage date and label if keeping an item for longer, even if it has not expired.",
+            "Residents are responsible for preventing food spoilage and unpleasant odors."
+        ],
+
+        "inspection": {
+            "conducted_by": "Resident Assistants",
+            "frequency": "Once or twice a week",
+            "rules": [
+                "Resident Assistants inspect refrigerator storage areas regularly.",
+                "Items violating refrigerator regulations will be discarded immediately.",
+                "Spoiled food and items producing unpleasant odors will be discarded regardless of storage period."
+            ]
+        },
+
+        "storage_limit": {
+            "title": "Storage Quantity Restrictions",
+            "container": {
+                "maximum_quantity": 1,
+                "maximum_capacity_liters": 3,
+                "allowed_shape": [
+                    "Flat",
+                    "Rectangular"
+                ],
+                "prohibited_shape": [
+                    "Round",
+                    "Tall"
+                ],
+                "provided_by": "Residents must provide their own containers."
+            },
+            "bottles_and_cartons": {
+                "maximum_quantity": 1,
+                "maximum_capacity_liters": 1.5,
+                "allowed_types": [
+                    "PET bottles",
+                    "Glass bottles",
+                    "Jam jars",
+                    "Milk cartons"
+                ],
+                "storage_location": "Refrigerator door",
+                "note": "Only one item from this category is allowed. For example, residents cannot store both a PET bottle and a milk carton."
+            }
+        },
+
+        "prohibited_items": [
+            "Alcoholic beverages",
+            "Unauthorized food such as cup noodles and stews",
+            "Spoiled food",
+            "Containers without room number, resident name or storage start date",
+            "Food stored in plastic bags or zip-top bags without containers",
+            "Individually stored food without a proper container",
+            "Eggs stored in egg cartons instead of storage containers",
+            "Non-food items such as cosmetics"
+        ]
+    },
+
+    "refrigerator_restrictions": {
+        "title": "Personal Refrigerator Restrictions",
+        "rules": [
+            "Communal refrigerator storage space is limited.",
+            "Only one storage container of 3 liters or less is permitted per resident.",
+            "Only one additional bottle, jar or milk carton of 1.5 liters or less is permitted.",
+            "Personal mini-refrigerators may be required for medications or herbal medicines that need refrigeration.",
+            "Personal mini-refrigerators require prior approval from the Resident Assistant Office.",
+            "Only KC-marked appliances are permitted."
+        ]
+    },
+
+    "cleaning_and_disposal": {
+        "title": "Refrigerator Cleaning and Disposal",
+        "cleaning_schedule": [
+            {
+                "month": "February",
+                "period": "Early February"
+            },
+            {
+                "month": "August",
+                "period": "Early August"
+            }
+        ],
+        "rules": [
+            "Refrigerators are cleaned twice a year.",
+            "Some food items may spoil during refrigerator cleaning.",
+            "All refrigerator contents will be disposed of at the end of February and August, after the Long-term B vacation stay period.",
+            "Residents must retrieve their personal belongings before moving out.",
+            "Residents must organize and dispose of their personal belongings when moving out.",
+            "Failure to clear personal belongings before moving out results in three penalty points."
+        ],
+        "move_out_penalty_points": 3
+    },
+
+    "safety_and_responsibility": {
+        "title": "Safety and Responsibility",
+        "rules": [
+            "The dormitory is not responsible for loss, damage or food spoilage caused by power outages.",
+            "Do not store valuable items in the communal refrigerator.",
+            "Stealing another resident's belongings may result in criminal prosecution and immediate expulsion.",
+            "Residents are responsible for their own stored food and belongings.",
+            "Medications and herbal medicines requiring refrigeration should not be stored in the communal refrigerator.",
+            "Residents should use an approved personal mini-refrigerator for refrigerated medications."
+        ]
+    }
+}

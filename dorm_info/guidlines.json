@@ -1,0 +1,344 @@
+
+{
+    "dormitory_name": "Korea University Anam Dormitory",
+
+    "guidelines": {
+
+        "immediate_eviction": {
+            "title": "Immediate Eviction",
+            "description": "Violations that result in immediate eviction and permanent or restricted readmission.",
+            "violations": [
+                {
+                    "category": "Fire and Cooking Hazards",
+                    "items": [
+                        "Using gas burners or portable gas stoves",
+                        "Using electric, oil or gas heaters",
+                        "Using cooking appliances in rooms",
+                        "Possessing flammable materials",
+                        "Using prohibited heating devices, except hair dryers"
+                    ]
+                },
+                {
+                    "category": "Violence and Misconduct",
+                    "items": [
+                        "Theft",
+                        "Property damage",
+                        "Assault or physical violence",
+                        "Threatening others",
+                        "Harassment or sexual harassment",
+                        "Sexual violence",
+                        "Illegal filming",
+                        "Insults or profanity"
+                    ]
+                },
+                {
+                    "category": "Drugs and Illegal Activities",
+                    "items": [
+                        "Possessing or using illegal drugs"
+                    ]
+                },
+                {
+                    "category": "Unauthorized Access",
+                    "items": [
+                        "Lending or transferring an access card to another person",
+                        "Allowing unauthorized or opposite-sex visitors to enter or stay in the dormitory"
+                    ]
+                },
+                {
+                    "category": "Internet Misuse",
+                    "items": [
+                        "Hacking",
+                        "IP theft",
+                        "Distributing computer viruses",
+                        "Using P2P programs",
+                        "Using illegal software",
+                        "Spreading false information to harm others"
+                    ]
+                }
+            ]
+        },
+
+        "eviction_violations": {
+            "title": "Violations Resulting in Eviction",
+            "readmission": "May re-apply after one year.",
+            "violations": [
+                "Smoking inside rooms, bathrooms, showers or hallways",
+                "Drinking alcohol inside the dormitory",
+                "Intoxication that disturbs other residents",
+                "Unauthorized room rental or subletting",
+                "Exchanging rooms or beds without authorization",
+                "Stealing or intentionally damaging personal or shared property"
+            ]
+        },
+
+        "demerit_points": {
+            "title": "Demerit Point System",
+            "description": "Residents receive penalty points for violations of dormitory regulations.",
+            "violations": [
+                {
+                    "points": 7,
+                    "items": [
+                        "Gambling or disruptive activities",
+                        "Keeping prohibited items in rooms",
+                        "Smoking in lounges, laundry rooms or balconies",
+                        "Possessing or consuming alcohol, including opened containers",
+                        "Bringing unauthorized visitors into private or common areas, including visitors from other dormitory buildings"
+                    ]
+                },
+                {
+                    "points": "5-7",
+                    "items": [
+                        "Ignoring instructions from dormitory staff or Resident Assistants",
+                        "Disrespectful behavior toward staff or Resident Assistants"
+                    ]
+                },
+                {
+                    "points": 5,
+                    "items": [
+                        "Using unauthorized electrical appliances",
+                        "Bringing unopened alcoholic beverages into the dormitory",
+                        "Allowing unauthorized people into study rooms, laundry rooms or bathrooms",
+                        "Staying in another resident's room without permission",
+                        "Entering the dormitory irregularly or without authorization"
+                    ]
+                },
+                {
+                    "points": 4,
+                    "items": [
+                        "Using another person's belongings without permission",
+                        "Bringing pets or animals into the dormitory"
+                    ]
+                },
+                {
+                    "points": 3,
+                    "items": [
+                        "Disruptive behavior unsuitable for communal living",
+                        "Failing to clean the room before moving out",
+                        "Changing rooms or beds without authorization"
+                    ]
+                },
+                {
+                    "points": 2,
+                    "items": [
+                        "Excessive noise that disturbs other residents"
+                    ]
+                },
+                {
+                    "points": 1,
+                    "items": [
+                        "Repeated violations of the same regulation"
+                    ]
+                }
+            ]
+        },
+
+        "punishment_system": {
+            "title": "Disciplinary Actions",
+            "rules": [
+                {
+                    "demerit_points": 7,
+                    "punishment": "Warning"
+                },
+                {
+                    "demerit_points": 10,
+                    "punishment": "Expulsion"
+                }
+            ],
+            "additional_rules": [
+                "Three additional demerit points after receiving a warning result in expulsion.",
+                "Demerit points accumulate across both semesters.",
+                "Merit points may offset demerit points, except for immediate eviction offenses.",
+                "Expelled residents must leave within three days.",
+                "Residents with disabilities or illnesses may be given seven days to leave."
+            ]
+        },
+
+        "access_card": {
+            "title": "Access Card Regulations",
+            "rules": [
+                "Residents must use only their own access cards.",
+                "Lending an access card to another person is prohibited.",
+                "Lost access cards must be replaced at the resident's own expense.",
+                "Temporary access cards must be returned to the security office within two days.",
+                "Access cards must be returned immediately upon moving out."
+            ]
+        },
+
+        "visitors": {
+            "title": "Visitor Regulations",
+            "rules": [
+                "Unauthorized visitors are not allowed in private rooms or common areas.",
+                "Visitors must receive permission before entering the dormitory.",
+                "Overnight visitors are prohibited without authorization.",
+                "Hosting unauthorized visitors may result in demerit points or disciplinary action.",
+                "Residents from other dormitory buildings are also subject to visitor restrictions."
+            ]
+        },
+
+        "room_and_roommates": {
+            "title": "Room and Roommate Regulations",
+            "rules": [
+                "Residents cannot exchange rooms or beds through mutual agreement.",
+                "Room changes are permitted only once per residence period.",
+                "Room changes may be requested due to physical characteristics of roommates, such as snoring.",
+                "Room changes may also be requested due to lifestyle or hygiene conflicts.",
+                "Residents should consult their Resident Assistant before requesting a room change.",
+                "Residents should discuss roommate conflicts with each other before submitting a room change request."
+            ]
+        },
+
+        "room_inspections": {
+            "title": "Room Inspection Regulations",
+            "rules": [
+                "Dormitory staff may conduct room inspections whenever necessary.",
+                "Residents must cooperate with room inspections.",
+                "Inspections may take place when residents are absent if they have given consent, during a pre-announced inspection period, or when they refuse inspection without a valid reason.",
+                "Staff may enter rooms without prior notice during emergencies involving fire or safety accidents.",
+                "Only permitted electrical appliances may be used.",
+                "Electrical appliances must be reported to the Resident Assistant before use.",
+                "Prohibited items must be discarded or sent home.",
+                "Residents must provide proof of disposal or shipment, such as a courier receipt or photograph, to their Resident Assistant."
+            ]
+        },
+
+        "cleanliness_and_health": {
+            "title": "Cleanliness and Health Regulations",
+            "rules": [
+                "Residents are responsible for cleaning their own rooms.",
+                "Residents are responsible for all medical expenses incurred during illness, including ambulance costs.",
+                "Legally designated infectious diseases must be reported immediately.",
+                "Residents with infectious diseases may be subject to emergency eviction according to regulations.",
+                "Residents must keep their rooms clean and maintain proper hygiene.",
+                "Residents must clean their rooms before moving out."
+            ]
+        },
+
+        "noise_and_shared_spaces": {
+            "title": "Noise and Shared Space Regulations",
+            "quiet_hours": {
+                "start": "23:00",
+                "end": "07:00",
+                "description": "Residents must maintain silence and avoid disturbing others during quiet hours."
+            },
+            "rules": [
+                "Excessive noise is prohibited, especially during quiet hours.",
+                "Personal belongings must not be left in common areas outside private rooms.",
+                "Residents must remove belongings from common areas within one day of receiving notice.",
+                "Unclaimed belongings may be discarded by dormitory staff.",
+                "Residents must lock their room doors when leaving.",
+                "Residents are responsible for losses or theft caused by their negligence.",
+                "Posters and advertisements require prior approval from the dormitory office.",
+                "Approved posters and advertisements must be removed after their designated period."
+            ]
+        },
+
+        "safety_drills": {
+            "title": "Safety and Emergency Drills",
+            "rules": [
+                "Residents must participate in all announced disaster prevention drills.",
+                "Residents must participate in all announced fire and evacuation drills.",
+                "Residents must follow emergency instructions from dormitory staff."
+            ]
+        },
+
+        "overnight_leave": {
+            "title": "Overnight Leave",
+            "rules": [
+                "Residents may stay outside the dormitory overnight without a specified limit.",
+                "No rental fee refund is provided for nights spent outside the dormitory."
+            ]
+        },
+
+        "move_in_and_residence": {
+            "title": "Move-in and Residence Requirements",
+            "residence_period": "Generally one academic year, following the academic calendar.",
+            "required_documents": [
+                "Tuberculosis test certificate",
+                "Dormitory regulations compliance agreement"
+            ],
+            "rules": [
+                "Residents must submit all required documents before the specified deadline.",
+                "Residents must pay dormitory fees by the designated payment deadline.",
+                "Late payment may result in eviction.",
+                "Only currently enrolled students in good academic standing are eligible to reside in the dormitory."
+            ]
+        },
+
+        "move_out": {
+            "title": "Move-out Regulations",
+            "rules": [
+                "Residents must check out by the designated end-of-term date.",
+                "Residents must remove all personal belongings before leaving.",
+                "Residents must clean their rooms before moving out.",
+                "Failure to clean the room may result in three demerit points.",
+                "Residents must submit a written move-out notice at least seven days in advance when leaving early.",
+                "Residents must submit a Move-Out Application Form for early departure.",
+                "Late move-out incurs a fine of twice the nightly rental fee multiplied by the number of overdue nights.",
+                "Lost or damaged dormitory property must be compensated for by the resident."
+            ]
+        },
+
+        "rental_fee_and_refund": {
+            "title": "Rental Fees and Refund Policy",
+            "payment": [
+                "Dormitory fees must be paid each semester.",
+                "Payments must be completed before the specified deadline.",
+                "Late payment may result in eviction."
+            ],
+            "refund_policy": [
+                {
+                    "condition": "Cancellation before moving in",
+                    "refund": "100%",
+                    "deduction": "None"
+                },
+                {
+                    "condition": "Moving out with 30 days or more remaining",
+                    "refund": "Based on the remaining days",
+                    "deduction": "10% cancellation fee"
+                },
+                {
+                    "condition": "Disciplinary eviction with 30 days or more remaining",
+                    "refund": "Based on the remaining days",
+                    "deduction": "10% cancellation fee plus 100,000 KRW"
+                },
+                {
+                    "condition": "Moving out with fewer than 30 days remaining",
+                    "refund": "No refund",
+                    "deduction": "Not applicable"
+                }
+            ],
+            "property_damage": "Residents must compensate for lost or damaged dormitory property."
+        },
+
+        "other_eviction_conditions": {
+            "title": "Other Reasons for Eviction",
+            "conditions": [
+                "No longer being a regularly enrolled student, including taking a leave of absence.",
+                "Receiving disciplinary action from the university.",
+                "Receiving an academic warning.",
+                "Having an infectious disease designated by law.",
+                "Being considered unable to live harmoniously with other residents.",
+                "Being expelled from the dormitory for disciplinary reasons may result in additional university disciplinary action."
+            ]
+        },
+
+        "facility_access": {
+            "title": "Dormitory Facility Access",
+            "rules": [
+                "Dormitory facilities are reserved for registered residents.",
+                "Non-residents may use facilities only with permission from the Director.",
+                "Special permission may be granted during summer or winter vacations for educational purposes."
+            ]
+        },
+
+        "important_notes": {
+            "title": "Important Notes",
+            "items": [
+                "Residents should carefully read and follow all dormitory regulations.",
+                "Certain violations may result in immediate eviction without the possibility of readmission.",
+                "Demerit points may accumulate across semesters.",
+                "Residents are responsible for checking official dormitory announcements and updates."
+            ]
+        }
+    }
+}

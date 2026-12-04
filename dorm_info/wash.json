@@ -1,0 +1,276 @@
+
+{
+    "title": "Laundry Guide",
+
+    "washer": {
+        "name": "LG Commercial Washer (Direct Drive)",
+        "machine_number": 3,
+        "payment": "RFID laundry card",
+        "price_krw": 1300,
+        "instruction_provider": "Unielux",
+
+        "steps": [
+            "Load laundry with detergent. Do not overload or exceed the MAX LOAD line.",
+            "Add liquid fabric softener.",
+            "Tag the laundry card on the reader ONCE.",
+            "Select the washing cycle.",
+            "Press the START button."
+        ],
+
+        "cycles": {
+            "whites": {
+                "korean": "강력세탁",
+                "description": "Heavy wash"
+            },
+            "regular": {
+                "korean": "표준세탁",
+                "description": "Standard wash",
+                "price_krw": 1300,
+                "recommended": true
+            },
+            "delicates": {
+                "korean": "합섬세탁",
+                "description": "Synthetic fabrics"
+            },
+            "woolen": {
+                "korean": "울세탁",
+                "description": "Wool"
+            },
+            "disable": {
+                "korean": "이용금지",
+                "description": "Unavailable"
+            }
+        },
+
+        "detergent_dispenser": {
+            "left_compartment": "Powder or liquid detergent",
+            "right_compartment": "Liquid fabric softener",
+            "red_x_compartment": "DO NOT USE",
+            "recommended_amount": {
+                "powder": "1 cup = 40g",
+                "liquid": "1 cup = 40ml"
+            },
+            "tip": "Putting detergent directly into the drum with laundry may provide better cleaning."
+        },
+
+        "prohibited": [
+            "Sheet-type detergent in the dispenser",
+            "Sheet-type fabric softener in the dispenser",
+            "Laundry nets",
+            "Washing sneakers",
+            "Overloading the machine"
+        ],
+
+        "precautions": [
+            "Tag the laundry card only ONCE. Tagging twice charges twice.",
+            "The door remains locked until the washing cycle finishes.",
+            "Leave the door open after use to air out the drum.",
+            "If UE appears, do not remove the laundry; press START.",
+            "If DE appears, close the door properly and try again."
+        ],
+
+        "display": {
+            "remaining_time": "Shows the remaining washing time.",
+            "progress_indicators": [
+                "Wash",
+                "Rinse",
+                "Spin"
+            ],
+            "suds": "Foam-removal operation"
+        },
+
+        "water_supply": [
+            "Orange hose",
+            "Blue hose"
+        ]
+    },
+
+    "dryer": {
+        "name": "LG Gas Dryer",
+        "payment": "RFID laundry card",
+        "instruction_provider": "Unielux",
+
+        "price": {
+            "control_panel_krw": 1800,
+            "instruction_poster_krw": 1300,
+            "confirmed_price_krw": null,
+            "note": "The control panel shows 1,800 KRW, while the instruction poster shows 1,300 KRW. The actual price needs confirmation."
+        },
+
+        "steps": [
+            "Clean the lint filter before use.",
+            "Load spin-dried laundry. Do not overload.",
+            "Tag the laundry card on the reader.",
+            "Select the drying cycle.",
+            "Press the START button."
+        ],
+
+        "cycles": {
+            "whites": {
+                "korean": "강력건조",
+                "description": "Strong dry",
+                "panel_price_krw": 1800
+            },
+            "perm_press": {
+                "korean": "표준건조",
+                "description": "Standard dry"
+            },
+            "delicates": {
+                "korean": "약건조",
+                "description": "Gentle dry"
+            },
+            "disable": {
+                "korean": "이용금지",
+                "description": "Unavailable"
+            }
+        },
+
+        "indicators": [
+            "Vent clogged",
+            "Dry",
+            "Cooling"
+        ],
+
+        "prohibited": [
+            "Drying sneakers",
+            "Drying items containing flammable substances",
+            "Drying items with gasoline, solvents, dry-cleaning detergent or cooking oil stains",
+            "Drying leather, rubber, silk or items with electrical parts due to heat damage risk"
+        ],
+
+        "precautions": [
+            "Remove all items from pockets, especially lighters, coins and flammable objects.",
+            "Make sure laundry is spun dry before using the dryer.",
+            "Wet clothes reduce drying performance.",
+            "Opening the door during a cycle stops the machine. Close the door and press START to restart.",
+            "The door and laundry may be hot during or immediately after a cycle.",
+            "Do not overload the dryer.",
+            "Do not use the dryer if GAS appears on the display."
+        ],
+
+        "error_messages": {
+            "GAS": "Do not use the dryer. The handwritten refund instructions are unclear."
+        },
+
+        "machine_information": {
+            "power_source": "City gas",
+            "gas_pressure_kpa": 2.5,
+            "display_example": "18:00",
+            "q_and_a_phone": null
+        }
+    },
+
+    "general_notes": [
+        "Both machines use RFID laundry cards.",
+        "Do not wash or dry sneakers.",
+        "Follow the instructions displayed on each machine.",
+        "Check the machine price before starting a cycle."
+    ],
+
+    "uncertain_information": [
+        {
+            "item": "Dryer price",
+            "details": "1,800 KRW on the control panel versus 1,300 KRW on the instruction poster."
+        },
+        {
+            "item": "Dryer refund instructions",
+            "details": "The handwritten note mentions a refund, but the instructions are not readable."
+        },
+        {
+            "item": "Dryer Q&A contact",
+            "details": "The phone number is covered with tape and cannot be identified."
+        },
+        {
+            "item": "Control panel instructions",
+            "details": "Some small printed cautions are partially illegible."
+        }
+    ],
+    "laundry_card_machine": {
+    "name": "Card Sales & Charger",
+    "korean_name": "카드판매 충전기",
+    "brand": "Unielux",
+
+    "card_price_krw": 1000,
+    "maximum_balance_krw": 30000,
+
+    "accepted_bills_krw": [1000, 5000, 10000],
+    "rejected_bills_krw": [50000],
+
+    "new_card": {
+        "steps": [
+            "Insert a bill into the bill slot.",
+            "Press the round red button to purchase a card.",
+            "Take the new card from the card dispenser."
+        ],
+        "options": {
+            "1000": {
+                "card_cost_krw": 1000,
+                "initial_balance_krw": 0
+            },
+            "5000": {
+                "card_cost_krw": 1000,
+                "initial_balance_krw": 4000
+            },
+            "10000": {
+                "card_cost_krw": 1000,
+                "initial_balance_krw": 9000
+            }
+        }
+    },
+
+    "recharge_card": {
+        "steps": [
+            "Place the card on the charging outlet and wait for the beep.",
+            "Insert money into the bill slot.",
+            "Press the round red button to charge the card.",
+            "Place the card on the outlet again to check the updated balance."
+        ],
+        "important": [
+            "Always press the round button after inserting money.",
+            "The card will not be charged if you do not press the button.",
+            "The remaining balance plus the inserted amount must not exceed 30000 KRW."
+        ]
+    },
+
+    "check_balance": {
+        "method": "Place the laundry card on the charging outlet.",
+        "result": "The remaining balance will appear on the LCD screen."
+    },
+
+    "refund": {
+        "location": "Laundry room next to the CU convenience store",
+        "hours": "Monday to Friday, 9:00 AM - 6:00 PM",
+        "method": [
+            "Turn the refund envelope dispenser knob counterclockwise.",
+            "Take one refund envelope.",
+            "Fill in the refund form with a pen.",
+            "Submit the form in person at the laundry room."
+        ],
+        "conditions": [
+            "Refunds are difficult.",
+            "Bent or damaged RFID cards may not be refunded.",
+            "Remaining money after purchasing a card is automatically added to the card and is not refunded."
+        ]
+    },
+
+    "contact": {
+        "phone": "010-2361-2019",
+        "purpose": "Laundry card inquiries"
+    },
+
+    "machine_features": [
+        "Blue LCD screen",
+        "One large red round button",
+        "Two bill slots with green indicator lights",
+        "Pink card charging and dispensing outlet",
+        "Lower locked cash cabinet",
+        "Refund envelope dispenser on the side"
+    ],
+
+    "uncertain_information": [
+        "Some handwritten instructions are partially illegible.",
+        "The exact distinction between the purchase and charging buttons is unclear; the machine appears to use one shared red button.",
+        "The support phone number on the instruction poster is covered."
+    ]
+}   
+}
