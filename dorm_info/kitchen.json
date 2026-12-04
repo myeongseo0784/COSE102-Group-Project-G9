@@ -1,9 +1,9 @@
 
 {
-    "title": "Frontier Hall Kitchen and Refrigerator Guidelines",
+    "title": "Frontier Hall kitchen and refrigerator guidelines",
 
     "eating_rules": {
-        "title": "Food and Eating Rules",
+        "title": "Food and eating rules",
         "rules": [
             "Cooking is not permitted inside Frontier Hall.",
             "Convenience store food and takeout food are allowed.",
@@ -15,7 +15,7 @@
             "Plain beverages should be flushed down the toilet.",
             "Seal general food waste tightly in a bag before putting it in the hallway trash bin."
         ],
-        "penalties": [
+        "penalties (refer to general guidlines for further details)": [
             {
                 "points": 3,
                 "violations": [
@@ -34,7 +34,7 @@
     },
 
     "refrigerator_rules": {
-        "title": "Communal Refrigerator Rules",
+        "title": "Communal refrigerator rules",
         "storage_requirements": [
             "All food must be stored in proper storage containers.",
             "PET bottles, glass bottles, jam jars and milk cartons that do not fit inside containers are exceptions.",
@@ -51,7 +51,7 @@
         ],
 
         "inspection": {
-            "conducted_by": "Resident Assistants",
+            "conducted_by": "Resident assistants",
             "frequency": "Once or twice a week",
             "rules": [
                 "Resident Assistants inspect refrigerator storage areas regularly.",
@@ -61,7 +61,7 @@
         },
 
         "storage_limit": {
-            "title": "Storage Quantity Restrictions",
+            "title": "Storage quantity restrictions",
             "container": {
                 "maximum_quantity": 1,
                 "maximum_capacity_liters": 3,
@@ -102,7 +102,7 @@
     },
 
     "refrigerator_restrictions": {
-        "title": "Personal Refrigerator Restrictions",
+        "title": "Personal refrigerator restrictions",
         "rules": [
             "Communal refrigerator storage space is limited.",
             "Only one storage container of 3 liters or less is permitted per resident.",
@@ -114,7 +114,7 @@
     },
 
     "cleaning_and_disposal": {
-        "title": "Refrigerator Cleaning and Disposal",
+        "title": "Refrigerator cleaning and disposal",
         "cleaning_schedule": [
             {
                 "month": "February",
@@ -137,7 +137,7 @@
     },
 
     "safety_and_responsibility": {
-        "title": "Safety and Responsibility",
+        "title": "Safety and responsibility",
         "rules": [
             "The dormitory is not responsible for loss, damage or food spoilage caused by power outages.",
             "Do not store valuable items in the communal refrigerator.",
