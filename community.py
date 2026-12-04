@@ -7,6 +7,8 @@ Community and Communication Module
 """
 
 from ui import title, select
+import matching
+
 import json
 from datetime import datetime
 from pathlib import Path
@@ -118,6 +120,7 @@ def send_request(user, target):
 # 4. Notifications (accept/ reject)
 
 def list_requests(uid):
+  me = _get_user(uid)
   requests = _load_data(REQUESTS)
   pending = [r for r in requests if r["status"] == "pending" and r["to"] == uid]
 
@@ -126,7 +129,8 @@ def list_requests(uid):
     sender = _get_user(r["from"])
     if sender is None:
       continue
-    print(f"\n[{i}] Request from {sender['name']}\n")
+    score = matching.compatibility(me, sender)
+    print(f"\n[{i}] Request from {sender['name']} (Compatibility: {score:.1f}%)\n")
     for k, v in sender.items():
       if k in ("student_id", "password", "name"):
         continue
