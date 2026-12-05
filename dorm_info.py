@@ -139,7 +139,7 @@ def show_map():
         return
     url = "https://www.google.com/maps/search/" + location.replace(" ", "+")
     print(f"\nOpening Map: {location}")
-        webbrowser.open(url)
+    webbrowser.open(url)
 
 def dorm_menu():
     if not data:
