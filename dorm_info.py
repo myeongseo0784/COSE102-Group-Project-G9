@@ -29,7 +29,7 @@ def load_info():
 def show_rules():
     files = {
         "1": "dorm.json",
-        "2": "guidlines.json",
+        "2": "guidelines.json",
         "3": "kitchen.json",
         "4": "wash.json"
     }
@@ -39,7 +39,7 @@ def show_rules():
             "[1] Dorm facilities",
             "[2] Dorm rules",
             "[3] Kitchen information",
-            "[4] Laundry information",
+            "[4] Washing information",
             "[5] Show all",
             "[x] Back"
         )
@@ -64,7 +64,6 @@ def show_rules():
             title(Path(name).stem.upper())
             print("=" * 60)
             display_data(content)
-            print("\n" + "=" * 60)
 
 def display_data(content, level=0):
     indent = "    " * level
@@ -146,10 +145,8 @@ def show_map():
     choice = input("Choose a dormitory: ").strip()
     if choice in ["1", "2", "3", "4", "5"]:
         location = dormitories[int(choice) - 1]
-        url = "https://www.google.com/maps/search/?api=1&query=" + quote_plus(
-            "Korea University " + location
-        )
-        print(f"\nOpening Google Maps: {location}")
+        url = "https://www.google.com/maps/search/?api=1&query=" + quote_plus("Korea University " + location)
+        print(f"\nOpening map: {location}")
         webbrowser.open(url)
         print("If Google Maps does not open, use this link:")
         print(url)
