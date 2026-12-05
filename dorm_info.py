@@ -23,8 +23,8 @@ def load_info():
         try:
             with open(DATA / name, encoding="utf-8") as f:
                 data[name] = json.load(f)
-        except FileNotFoundError:
-            print(f"Info file not found: {name}")
+        except (FileNotFoundError, json.JSONDecodeError) as e:
+            print(f"Cannot load info file {name}: {e}")
 
 def show_rules():
     for name, content in data.items():
