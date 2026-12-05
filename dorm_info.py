@@ -26,9 +26,9 @@ def load_info():
         except (FileNotFoundError, json.JSONDecodeError) as e:
             print(f"Cannot load info file {name}: {e}")
 
+
 def show_rules():
     files = {
-        "1": "dorm.json",
         "2": "guidelines.json",
         "3": "kitchen.json",
         "4": "wash.json"
@@ -39,13 +39,35 @@ def show_rules():
             "[1] Dorm facilities",
             "[2] Dorm rules",
             "[3] Kitchen information",
-            "[4] Washing information",
+            "[4] Laundry information",
             "[5] Show all",
             "[x] Back"
         )
-
         if choice == "x":
             return
+        elif choice == "1":
+            dorm_data = data.get("dorm.json", {})
+            dormitories = dorm_data.get("dormitories", [])
+            while True:
+                title("Select Dormitory")
+                options = [
+                    f"[{i}] {dorm.get('name', 'Unknown Dormitory')}"
+                    for i, dorm in enumerate(dormitories, 1)
+                ]
+                options.append("[x] Back")
+                dorm_choice = select(*options)
+                if dorm_choice == "x":
+                    break
+                if dorm_choice.isdigit():
+                    index = int(dorm_choice) - 1
+                    if 0 <= index < len(dormitories):
+                        selected_dorm = dormitories[index]
+                        title(selected_dorm.get("name", "Dormitory"))
+                        display_data(selected_dorm)
+                    else:
+                        print("Invalid choice.")
+                else:
+                    print("Invalid choice.")
         elif choice == "5":
             selected_data = data.items()
         elif choice in files:
@@ -58,12 +80,11 @@ def show_rules():
         else:
             print("Invalid choice. Please try again.")
             continue
-
-        for name, content in selected_data:
-            print("\n" + "=" * 60)
-            title(Path(name).stem.upper())
-            print("=" * 60)
-            display_data(content)
+        if choice == "5" or choice in files:
+            for name, content in selected_data:
+                print("\n" + "=" * 60)
+                title(Path(name).stem.upper())
+                display_data(content)
 
 def display_data(content, level=0):
     indent = "    " * level
