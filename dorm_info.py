@@ -26,6 +26,7 @@ def load_info():
         except (FileNotFoundError, json.JSONDecodeError) as e:
             print(f"Cannot load info file {name}: {e}")
 
+
 def show_rules():
     while True:
         title("Select Information")
@@ -39,7 +40,7 @@ def show_rules():
         )
         files = {
             "1": "dorm.json",
-            "2": "guidlines.json",
+            "2": "guidelines.json",
             "3": "kitchen.json",
             "4": "wash.json"
         }
@@ -53,28 +54,25 @@ def show_rules():
             if filename in data:
                 selected_data = [(filename, data[filename])]
             else:
-                print("Information not found.")
+                print("Information not found:", filename)
                 continue
         else:
             print("Invalid choice. Please try again.")
             continue
-    
-    for name, content in selected_data():
-        title(f"{Path(name).stem.upper()}")
-        if not isinstance(content, dict):
-            content = {"info": content}
-    
-        for category, details in content.items():
-            print(f"\n[{category.upper()}]\n")
-            
-            if isinstance(details, dict):
-                for key, value in details.items():
-                    print(f"- {key}: {value}")
-            elif isinstance(details, list):
-                for item in details:
-                    print(f"- {item}")
-            else:
-                print(f"- {details}")
+        for name, content in selected_data:
+            title(Path(name).stem.upper())
+            if not isinstance(content, dict):
+                content = {"info": content}
+            for category, details in content.items():
+                print(f"\n[{category.upper()}]\n")
+                if isinstance(details, dict):
+                    for key, value in details.items():
+                        print(f"- {key}: {value}")
+                elif isinstance(details, list):
+                    for item in details:
+                        print(f"- {item}")
+                else:
+                    print(f"- {details}")
 
 def search(keyword):
     keyword = keyword.strip().lower() 
@@ -119,27 +117,31 @@ def cookie(key=None, value=None):
     else: 
         print("The collection of data is not permitted. Data cannot be collected.")
 
+from urllib.parse import quote_plus
+
 def show_map():
     dormitories = [
         "Student Dormitory",
         "Frontier Dormitory",
         "CJ I-House Dormitory",
         "Anam I-House Dormitory",
-        "Global House Dormitory",
+        "Global House Dormitory"
     ]
-
     title("Dormitory Locations")
     for i, dorm in enumerate(dormitories, 1):
         print(f"[{i}] {dorm}")
-    choice = input("Choose a dormitory: ").lower()
+    choice = input("Choose a dormitory: ").strip()
     if choice in ["1", "2", "3", "4", "5"]:
         location = dormitories[int(choice) - 1]
+        url = "https://www.google.com/maps/search/?api=1&query=" + quote_plus(
+            "Korea University " + location
+        )
+        print(f"\nOpening Google Maps: {location}")
+        webbrowser.open(url)
+        print("If Google Maps does not open, use this link:")
+        print(url)
     else:
         print("Invalid choice.")
-        return
-    url = "https://www.google.com/maps/search/" + location.replace(" ", "+")
-    print(f"\nOpening Map: {location}")
-    webbrowser.open(url)
 
 def dorm_menu():
     if not data:
