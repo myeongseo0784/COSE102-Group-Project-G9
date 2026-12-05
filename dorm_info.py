@@ -26,8 +26,13 @@ def load_info():
         except (FileNotFoundError, json.JSONDecodeError) as e:
             print(f"Cannot load info file {name}: {e}")
 
-
 def show_rules():
+    files = {
+        "1": "dorm.json",
+        "2": "guidlines.json",
+        "3": "kitchen.json",
+        "4": "wash.json"
+    }
     while True:
         title("Select Information")
         choice = select(
@@ -38,12 +43,6 @@ def show_rules():
             "[5] Show all",
             "[x] Back"
         )
-        files = {
-            "1": "dorm.json",
-            "2": "guidelines.json",
-            "3": "kitchen.json",
-            "4": "wash.json"
-        }
 
         if choice == "x":
             return
@@ -59,24 +58,17 @@ def show_rules():
         else:
             print("Invalid choice. Please try again.")
             continue
-       
+
         for name, content in selected_data:
+            print("\n" + "=" * 60)
             title(Path(name).stem.upper())
-            if not isinstance(content, dict):
-                content = {"info": content}
-            for category, details in content.items():
-                print(f"\n[{category.upper()}]\n")
-                if isinstance(details, dict):
-                    for key, value in details.items():
-                        print(f"- {key}: {value}")
-                elif isinstance(details, list):
-                    for item in details:
-                        print(f"- {item}")
-                else:
-                    print(f"- {details}")
+            print("=" * 60)
+            display_data(content)
+            print("\n" + "=" * 60)
 
 def display_data(content, level=0):
     indent = "    " * level
+
     if isinstance(content, dict):
         for key, value in content.items():
             label = key.replace("_", " ").title()
