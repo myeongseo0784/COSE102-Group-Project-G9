@@ -22,7 +22,7 @@
             "regular": {
                 "korean": "표준세탁",
                 "description": "Standard wash",
-                "price_krw": 1300,
+                "price_krw": 1300
             },
             "delicates": {
                 "korean": "합섬세탁",
