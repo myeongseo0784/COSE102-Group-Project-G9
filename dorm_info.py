@@ -97,7 +97,7 @@ def show_map():
         "Global House Dormitory",
     ]
 
-    print("Dormitory Locations")
+    title("Dormitory Locations")
     for i, dorm in enumerate(dormitories, 1):
         print(f"[{i}] {dorm}")
     choice = input("Choose a dormitory: ").lower()
