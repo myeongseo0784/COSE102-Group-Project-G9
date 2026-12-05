@@ -10,7 +10,7 @@ Evelyn
 """
 
 from ui import title, select
-import json
+import json, webbrowser
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data"
@@ -27,7 +27,39 @@ def load_info():
             print(f"Cannot load info file {name}: {e}")
 
 def show_rules():
-    for name, content in data.items():
+    while True:
+        title("Select Information")
+        choice = select(
+            "[1] Dorm facilities",
+            "[2] Dorm rules",
+            "[3] Kitchen information",
+            "[4] Laundry information",
+            "[5] Show all",
+            "[x] Back"
+        )
+        files = {
+            "1": "dorm.json",
+            "2": "guidlines.json",
+            "3": "kitchen.json",
+            "4": "wash.json"
+        }
+
+        if choice == "x":
+            return
+        elif choice == "5":
+            selected_data = data.items()
+        elif choice in files:
+            filename = files[choice]
+            if filename in data:
+                selected_data = [(filename, data[filename])]
+            else:
+                print("Information not found.")
+                continue
+        else:
+            print("Invalid choice. Please try again.")
+            continue
+    
+    for name, content in selected_data():
         title(f"{Path(name).stem.upper()}")
         if not isinstance(content, dict):
             content = {"info": content}
@@ -87,7 +119,6 @@ def cookie(key=None, value=None):
     else: 
         print("The collection of data is not permitted. Data cannot be collected.")
 
-from IPython.display import display, HTML
 def show_map():
     dormitories = [
         "Student Dormitory",
@@ -107,17 +138,8 @@ def show_map():
         print("Invalid choice.")
         return
     url = "https://www.google.com/maps/search/" + location.replace(" ", "+")
-    display(HTML(f'''
-    <a href="{url}" target="_blank" style="
-        display: inline-block;
-        background-color: #8C0000;
-        color: white;
-        padding: 12px 25px;
-        text-decoration: none;
-        border-radius: 6px;
-        font-weight: bold;
-        font-size: 15px;
-    ">Go to Map</a> '''))
+    print(f"\nOpening Map: {location}")
+        webbrowser.open(url)
 
 def dorm_menu():
     if not data:
