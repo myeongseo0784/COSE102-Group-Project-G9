@@ -166,7 +166,9 @@ def show_map():
     choice = input("Choose a dormitory: ").strip()
     if choice in ["1", "2", "3", "4", "5"]:
         location = dormitories[int(choice) - 1]
-        url = "https://www.google.com/maps/search/?api=1&query=" + quote_plus("Korea University " + location)
+        url = "https://www.google.com/maps/search/?api=1&query=" + quote_plus(
+            "Korea University " + location
+        )
         print(f"\nOpening map: {location}")
         webbrowser.open(url)
         print("If Google Maps does not open, use this link:")
