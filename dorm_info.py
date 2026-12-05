@@ -59,6 +59,7 @@ def show_rules():
         else:
             print("Invalid choice. Please try again.")
             continue
+       
         for name, content in selected_data:
             title(Path(name).stem.upper())
             if not isinstance(content, dict):
@@ -73,6 +74,26 @@ def show_rules():
                         print(f"- {item}")
                 else:
                     print(f"- {details}")
+
+def display_data(content, level=0):
+    indent = "    " * level
+    if isinstance(content, dict):
+        for key, value in content.items():
+            label = key.replace("_", " ").title()
+            if isinstance(value, (dict, list)):
+                print(f"\n{indent}--- {label} ---")
+                display_data(value, level + 1)
+            else:
+                print(f"{indent}• {label}: {value}")
+    elif isinstance(content, list):
+        for i, item in enumerate(content, 1):
+            if isinstance(item, (dict, list)):
+                print(f"\n{indent}[{i}]")
+                display_data(item, level + 1)
+            else:
+                print(f"{indent}• {item}")
+    else:
+        print(f"{indent}• {content}")
 
 def search(keyword):
     keyword = keyword.strip().lower() 
