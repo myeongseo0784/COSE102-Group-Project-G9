@@ -87,16 +87,50 @@ def cookie(key=None, value=None):
     else: 
         print("The collection of data is not permitted. Data cannot be collected.")
 
+from IPython.display import display, HTML
+def show_map():
+    dormitories = [
+        "Student Dormitory",
+        "Frontier Dormitory",
+        "CJ I-House Dormitory",
+        "Anam I-House Dormitory",
+        "Global House Dormitory",
+    ]
+
+    print("Dormitory Locations")
+    for i, dorm in enumerate(dormitories, 1):
+        print(f"[{i}] {dorm}")
+    choice = input("Choose a dormitory: ").lower()
+    if choice in ["1", "2", "3", "4", "5"]:
+        location = dormitories[int(choice) - 1]
+    else:
+        print("Invalid choice.")
+        return
+    url = "https://www.google.com/maps/search/" + location.replace(" ", "+")
+    display(HTML(f'''
+    <a href="{url}" target="_blank" style="
+        display: inline-block;
+        background-color: #8C0000;
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        font-size: 15px;
+    ">Go to Map</a> '''))
+
 def dorm_menu():
     if not data:
         load_info()
     while True:
         title("Dorm Information")
-        choice = select("[1] Dorm Rules", "[2] Search", "[x] Back")
+        choice = select("[1] Dorm Rules", "[2] Search", "[3] Dormitory location map", "[x] Back")
         if choice == "1":
             show_rules()
         elif choice == "2":
             search(input("Keyword: "))
+        elif choice == "3":
+            show_map()
         elif choice == "x":
             return
         else:
